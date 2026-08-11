@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moodlens — Visual Aesthetic Search Tool</title>
+    <!-- Outfit & Inter Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="brand">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <div>
+                    <h1>Moodlens</h1>
+                    <p class="tagline">Explore cinema & television through poster aesthetics</p>
+                </div>
+            </div>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Search by title..." autocomplete="off">
+                </div>
+            </div>
+            
+            <!-- Media Toggle -->
+            <div class="media-toggle-container">
+                <button class="toggle-btn active" id="btn-films" data-type="films">
+                    <i class="fa-solid fa-film"></i> Films
+                </button>
+                <button class="toggle-btn" id="btn-tv" data-type="tv">
+                    <i class="fa-solid fa-tv"></i> TV Shows
+                </button>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <!-- Sidebar Filters -->
+            <aside class="sidebar">
+                <div class="filter-section">
+                    <h3 class="section-title"><i class="fa-solid fa-palette"></i> Base Aesthetic Color</h3>
+                    
+                    <!-- Color Picker Panel -->
+                    <div class="color-picker-wrapper">
+                        <div class="color-orb-outer">
+                            <input type="color" id="color-picker" value="#6366f1">
+                            <div class="color-orb-inner" id="color-orb-preview" style="background-color: #6366f1;"></div>
+                        </div>
+                        <div class="color-picker-info">
+                            <span class="color-label">Active Color</span>
+                            <span class="color-hex" id="active-color-hex">#6366F1</span>
+                        </div>
+                        <button class="clear-color-btn" id="clear-color" title="Clear Color Filter">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <!-- Mood Preset Swatches -->
+                    <div class="mood-presets">
+                        <span class="sub-label">Mood Presets</span>
+                        <div class="presets-grid">
+                            <button class="preset-btn" data-color="#141414" data-sat-min="0.0" data-sat-max="0.2" data-bright-min="0.0" data-bright-max="0.3" title="Dark Noir">
+                                <span class="preset-dot" style="background: #141414; border: 1px solid #333;"></span>
+                                <span class="preset-name">Dark Noir</span>
+                            </button>
+                            <button class="preset-btn" data-color="#ec4899" data-sat-min="0.6" data-sat-max="1.0" data-bright-min="0.4" data-bright-max="0.8" title="Neon Cyber">
+                                <span class="preset-dot" style="background: linear-gradient(135deg, #ec4899, #06b6d4);"></span>
+                                <span class="preset-name">Neon Cyber</span>
+                            </button>
+                            <button class="preset-btn" data-color="#f59e0b" data-sat-min="0.4" data-sat-max="0.9" data-bright-min="0.5" data-bright-max="0.9" title="Golden Hour">
+                                <span class="preset-dot" style="background: linear-gradient(135deg, #f59e0b, #ef4444);"></span>
+                                <span class="preset-name">Golden Hour</span>
+                            </button>
+                            <button class="preset-btn" data-color="#a5f3fc" data-sat-min="0.0" data-sat-max="0.4" data-bright-min="0.7" data-bright-max="1.0" title="Pastel Dreams">
+                                <span class="preset-dot" style="background: linear-gradient(135deg, #a5f3fc, #fbcfe8);"></span>
+                                <span class="preset-name">Pastel</span>
+                            </button>
+                            <button class="preset-btn" data-color="#065f46" data-sat-min="0.2" data-sat-max="0.6" data-bright-min="0.1" data-bright-max="0.5" title="Muted Forest">
+                                <span class="preset-dot" style="background: linear-gradient(135deg, #065f46, #78350f);"></span>
+                                <span class="preset-name">Muted Forest</span>
+                            </button>
+                            <button class="preset-btn" data-color="#ef4444" data-sat-min="0.7" data-sat-max="1.0" data-bright-min="0.5" data-bright-max="1.0" title="Vibrant Pop">
+                                <span class="preset-dot" style="background: linear-gradient(135deg, #ef4444, #3b82f6);"></span>
+                                <span class="preset-name">Vibrant Pop</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Saturation Sliders -->
+                <div class="filter-section">
+                    <h3 class="section-title"><i class="fa-solid fa-droplet"></i> Saturation Range</h3>
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <span>Minimum</span>
+                            <span id="val-sat-min">0.0</span>
+                        </div>
+                        <input type="range" id="slider-sat-min" min="0" max="1" step="0.05" value="0.0">
+                    </div>
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <span>Maximum</span>
+                            <span id="val-sat-max">1.0</span>
+                        </div>
+                        <input type="range" id="slider-sat-max" min="0" max="1" step="0.05" value="1.0">
+                    </div>
+                </div>
+
+                <!-- Brightness Sliders -->
+                <div class="filter-section">
+                    <h3 class="section-title"><i class="fa-solid fa-sun"></i> Brightness Range</h3>
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <span>Minimum</span>
+                            <span id="val-bright-min">0.0</span>
+                        </div>
+                        <input type="range" id="slider-bright-min" min="0" max="1" step="0.05" value="0.0">
+                    </div>
+                    <div class="slider-group">
+                        <div class="slider-header">
+                            <span>Maximum</span>
+                            <span id="val-bright-max">1.0</span>
+                        </div>
+                        <input type="range" id="slider-bright-max" min="0" max="1" step="0.05" value="1.0">
+                    </div>
+                </div>
+
+                <!-- Reset Filters Button -->
+                <button class="reset-all-btn" id="reset-all">
+                    <i class="fa-solid fa-rotate-left"></i> Reset All Filters
+                </button>
+            </aside>
+
+            <!-- Results Grid Container -->
+            <main class="results-container">
+                <div class="results-bar">
+                    <span class="results-count" id="results-count">Searching database...</span>
+                    <span class="sorting-indicator" id="sorting-indicator">Sorted by Rank</span>
+                </div>
+
+                <div class="media-grid" id="media-grid">
+                    <!-- Shimmer Loaders will populate here dynamically -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Detail Modal -->
+    <div class="modal-overlay" id="detail-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close" title="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="modal-content" id="modal-content-body">
+                <!-- Dynamically populated in app.js -->
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Color code copied to clipboard!</div>
+
+    <script src="app.js?v=4"></script>
+</body>
+</html>

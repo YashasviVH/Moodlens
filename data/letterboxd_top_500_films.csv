@@ -1,0 +1,501 @@
+﻿Rank,Film Title,Release Year,Director(s),Decade
+1,Harakiri,1962,Masaki Kobayashi,1960s
+2,The Human Condition III: A Soldier's Prayer,1961,Masaki Kobayashi,1960s
+3,12 Angry Men,1957,Sidney Lumet,1950s
+4,Come and See,1985,Elem Klimov,1980s
+5,Seven Samurai,1954,Akira Kurosawa,1950s
+6,High and Low,1963,Akira Kurosawa,1960s
+7,The Godfather Part II,1974,Francis Ford Coppola,1970s
+8,The Shawshank Redemption,1994,Frank Darabont,1990s
+9,The Human Condition I: No Greater Love,1959,Masaki Kobayashi,1950s
+10,City of God,2002,"Fernando Meirelles, Kátia Lund",2000s
+11,The Lord of the Rings: The Return of the King,2003,Peter Jackson,2000s
+12,Schindler's List,1993,Steven Spielberg,1990s
+13,The Godfather,1972,Francis Ford Coppola,1970s
+14,Parasite,2019,Bong Joon-ho,2010s
+15,Spirited Away,2001,Hayao Miyazaki,2000s
+16,Spider-Man: Into the Spider-Verse,2018,"Bob Persichetti, Peter Ramsey, Rodney Rothman",2010s
+17,Yi Yi,2000,Edward Yang,2000s
+18,Ran,1985,Akira Kurosawa,1980s
+19,La Haine,1995,Mathieu Kassovitz,1990s
+20,A Brighter Summer Day,1991,Edward Yang,1990s
+21,"The Good, the Bad and the Ugly",1966,Sergio Leone,1960s
+22,Le Trou,1960,Jacques Becker,1960s
+23,Cinema Paradiso,1988,Giuseppe Tornatore,1980s
+24,The Dark Knight,2008,Christopher Nolan,2000s
+25,Autumn Sonata,1978,Ingmar Bergman,1970s
+26,The Human Condition II: Road to Eternity,1959,Masaki Kobayashi,1950s
+27,There Will Be Blood,2007,Paul Thomas Anderson,2000s
+28,GoodFellas,1990,Martin Scorsese,1990s
+29,The Battle of Algiers,1966,Gillo Pontecorvo,1960s
+30,The Cranes Are Flying,1957,Mikhail Kalatozov,1950s
+31,Paths of Glory,1957,Stanley Kubrick,1950s
+32,Andrei Rublev,1966,Andrei Tarkovsky,1960s
+33,Interstellar,2014,Christopher Nolan,2010s
+34,It's a Wonderful Life,1946,Frank Capra,1940s
+35,Apocalypse Now,1979,Francis Ford Coppola,1970s
+36,The Passion of Joan of Arc,1928,Carl Theodor Dreyer,1920s
+37,Whiplash,2014,Damien Chazelle,2010s
+38,Sansho the Bailiff,1954,Kenji Mizoguchi,1950s
+39,Stalker,1979,Andrei Tarkovsky,1970s
+40,The Empire Strikes Back,1980,Irvin Kershner,1980s
+41,Do the Right Thing,1989,Spike Lee,1980s
+42,Nobody Knows,2004,Hirokazu Kore-eda,2000s
+43,Barry Lyndon,1975,Stanley Kubrick,1970s
+44,The Pianist,2002,Roman Polanski,2000s
+45,Nights of Cabiria,1957,Federico Fellini,1950s
+46,Farewell My Concubine,1993,Chen Kaige,1990s
+47,Princess Mononoke,1997,Hayao Miyazaki,1990s
+48,Once Upon a Time in the West,1968,Sergio Leone,1960s
+49,Love Exposure,2008,Sion Sono,2000s
+50,Persona,1966,Ingmar Bergman,1960s
+51,The Lord of the Rings: The Fellowship of the Ring,2001,Peter Jackson,2000s
+52,Sátántangó,1994,Béla Tarr,1990s
+53,Perfect Blue,1997,Satoshi Kon,1990s
+54,Paper Moon,1973,Peter Bogdanovich,1970s
+55,Scenes from a Marriage,1974,Ingmar Bergman,1970s
+56,Sherlock Jr.,1924,Buster Keaton,1920s
+57,"Paris, Texas",1984,Wim Wenders,1980s
+58,Good Will Hunting,1997,Gus Van Sant,1990s
+59,A Separation,2011,Asghar Farhadi,2010s
+60,Swing Girls,2004,Shinobu Yaguchi,2000s
+61,Oldboy,2003,Park Chan-wook,2000s
+62,Apur Sansar,1959,Satyajit Ray,1950s
+63,One Flew Over the Cuckoo's Nest,1975,Miloš Forman,1970s
+64,Ikiru,1952,Akira Kurosawa,1950s
+65,Portrait of a Lady on Fire,2019,Céline Sciamma,2010s
+66,Woman in the Dunes,1964,Hiroshi Teshigahara,1960s
+67,Mirror,1975,Andrei Tarkovsky,1970s
+68,Modern Times,1936,Charlie Chaplin,1930s
+69,Rear Window,1954,Alfred Hitchcock,1950s
+70,Monster,2023,Hirokazu Kore-eda,2020s
+71,City Lights,1931,Charlie Chaplin,1930s
+72,Grave of the Fireflies,1988,Isao Takahata,1980s
+73,When a Woman Ascends the Stairs,1960,Mikio Naruse,1960s
+74,Pather Panchali,1955,Satyajit Ray,1950s
+75,The Silence of the Lambs,1991,Jonathan Demme,1990s
+76,Neon Genesis Evangelion: The End of Evangelion,1997,Hideaki Anno,1990s
+77,Late Spring,1949,Yasujirō Ozu,1940s
+78,Sunset Boulevard,1950,Billy Wilder,1950s
+79,Spider-Man: Across the Spider-Verse,2023,"Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",2020s
+80,Mulholland Drive,2001,David Lynch,2000s
+81,Fight Club,1999,David Fincher,1990s
+82,Tokyo Story,1953,Yasujirō Ozu,1950s
+83,In the Mood for Love,2000,Wong Kar-wai,2000s
+84,Psycho,1960,Alfred Hitchcock,1960s
+85,M,1931,Fritz Lang,1930s
+86,Taxi Driver,1976,Martin Scorsese,1970s
+87,The Apartment,1960,Billy Wilder,1960s
+88,Bicycle Thieves,1948,Vittorio De Sica,1940s
+89,The Thing,1982,John Carpenter,1980s
+90,Alien,1979,Ridley Scott,1970s
+91,Amadeus,1984,Miloš Forman,1980s
+92,Inglourious Basterds,2009,Quentin Tarantino,2000s
+93,Pulp Fiction,1994,Quentin Tarantino,1990s
+94,The Red Shoes,1948,"Michael Powell, Emeric Pressburger",1940s
+95,Fanny and Alexander,1982,Ingmar Bergman,1980s
+96,Double Indemnity,1944,Billy Wilder,1940s
+97,Playtime,1967,Jacques Tati,1960s
+98,A Clockwork Orange,1971,Stanley Kubrick,1970s
+99,Chungking Express,1994,Wong Kar-wai,1990s
+100,The Elephant Man,1980,David Lynch,1980s
+101,Memento,2000,Christopher Nolan,2000s
+102,A Woman Under the Influence,1974,John Cassavetes,1970s
+103,Nayakan,1987,Mani Ratnam,1980s
+104,The Lord of the Rings: The Two Towers,2002,Peter Jackson,2000s
+105,Memories of Murder,2003,Bong Joon-ho,2000s
+106,Grave of the Fireflies,1988,Isao Takahata,1980s
+107,The Shining,1980,Stanley Kubrick,1980s
+108,Incendies,2010,Denis Villeneuve,2010s
+109,La La Land,2016,Damien Chazelle,2010s
+110,The Truman Show,1998,Peter Weir,1990s
+111,Blade Runner 2049,2017,Denis Villeneuve,2010s
+112,Cure,1997,Kiyoshi Kurosawa,1990s
+113,Wild Strawberries,1957,Ingmar Bergman,1950s
+114,Tokyo Story,1953,Yasujirō Ozu,1950s
+115,L'Avventura,1960,Michelangelo Antonioni,1960s
+116,Princess Mononoke,1997,Hayao Miyazaki,1990s
+117,Full Metal Jacket,1987,Stanley Kubrick,1980s
+118,Before Sunrise,1995,Richard Linklater,1990s
+119,Before Sunset,2004,Richard Linklater,2000s
+120,Before Midnight,2013,Richard Linklater,2010s
+121,Drive My Car,2021,Ryusuke Hamaguchi,2020s
+122,The Zone of Interest,2023,Jonathan Glazer,2020s
+123,Eternal Sunshine of the Spotless Mind,2004,Michel Gondry,2000s
+124,Amélie,2001,Jean-Pierre Jeunet,2000s
+125,L.A. Confidential,1997,Curtis Hanson,1990s
+126,Reservoir Dogs,1992,Quentin Tarantino,1990s
+127,Snatch,2000,Guy Ritchie,2000s
+128,Heat,1995,Michael Mann,1990s
+129,Scarface,1983,Brian De Palma,1980s
+130,No Country for Old Men,2007,Joel & Ethan Coen,2000s
+131,Fargo,1996,Joel & Ethan Coen,1990s
+132,The Big Lebowski,1998,Joel & Ethan Coen,1990s
+133,Vertigo,1958,Alfred Hitchcock,1950s
+134,North by Northwest,1959,Alfred Hitchcock,1950s
+135,The Third Man,1949,Carol Reed,1940s
+136,Chinatown,1974,Roman Polanski,1970s
+137,The Great Dictator,1940,Charlie Chaplin,1940s
+138,Paths of Glory,1957,Stanley Kubrick,1950s
+139,Deer Hunter,1978,Michael Cimino,1970s
+140,Platoon,1986,Oliver Stone,1980s
+141,Unforgiven,1992,Clint Eastwood,1990s
+142,Blade Runner,1982,Ridley Scott,1980s
+143,2001: A Space Odyssey,1968,Stanley Kubrick,1960s
+144,Solaris,1972,Andrei Tarkovsky,1970s
+145,Stalker,1979,Andrei Tarkovsky,1970s
+146,Howl's Moving Castle,2004,Hayao Miyazaki,2000s
+147,Nausicaä of the Valley of the Wind,1984,Hayao Miyazaki,1980s
+148,My Neighbor Totoro,1988,Hayao Miyazaki,1980s
+149,Kiki's Delivery Service,1989,Hayao Miyazaki,1980s
+150,Akira,1988,Katsuhiro Otomo,1980s
+151,Ghost in the Shell,1995,Mamoru Oshii,1990s
+152,Neon Genesis Evangelion: The End of Evangelion,1997,Hideaki Anno,1990s
+153,Your Name.,2016,Makoto Shinkai,2010s
+154,A Silent Voice,2016,Naoko Yamada,2010s
+155,The Prestige,2006,Christopher Nolan,2000s
+156,Inception,2010,Christopher Nolan,2010s
+157,Dune: Part Two,2024,Denis Villeneuve,2020s
+158,Oppenheimer,2023,Christopher Nolan,2020s
+159,Catch Me If You Can,2002,Steven Spielberg,2000s
+160,Jurassic Park,1993,Steven Spielberg,1990s
+161,Raiders of the Lost Ark,1981,Steven Spielberg,1980s
+162,John Wick: Chapter 4,2023,Chad Stahelski,2020s
+163,Mad Max: Fury Road,2015,George Miller,2010s
+164,Terminator 2: Judgment Day,1991,James Cameron,1990s
+165,Aliens,1986,James Cameron,1980s
+166,The Matrix,1999,The Wachowskis,1990s
+167,Kill Bill: Vol. 1,2003,Quentin Tarantino,2000s
+168,Django Unchained,2012,Quentin Tarantino,2010s
+169,The Grand Budapest Hotel,2014,Wes Anderson,2010s
+170,Fantastic Mr. Fox,2009,Wes Anderson,2000s
+171,The Handmaiden,2016,Park Chan-wook,2010s
+172,Decision to Leave,2022,Park Chan-wook,2020s
+173,In the Mood for Love,2000,Wong Kar-wai,2000s
+174,Fallen Angels,1995,Wong Kar-wai,1990s
+175,Happy Together,1997,Wong Kar-wai,1990s
+176,2046,2004,Wong Kar-wai,2000s
+177,Rashomon,1950,Akira Kurosawa,1950s
+178,Yojimbo,1961,Akira Kurosawa,1960s
+179,Sanjuro,1962,Akira Kurosawa,1960s
+180,Throne of Blood,1957,Akira Kurosawa,1950s
+181,Kagemusha,1980,Akira Kurosawa,1980s
+182,The Seventh Seal,1957,Ingmar Bergman,1950s
+183,Fanny and Alexander,1982,Ingmar Bergman,1980s
+184,Wild Reeds,1994,André Téchiné,1990s
+185,Cleo from 5 to 7,1962,Agnès Varda,1960s
+186,Vagabond,1985,Agnès Varda,1980s
+187,The Rules of the Game,1939,Jean Renoir,1930s
+188,Grand Illusion,1937,Jean Renoir,1930s
+189,Breathless,1960,Jean-Luc Godard,1960s
+190,Contempt,1963,Jean-Luc Godard,1960s
+191,Band of Outsiders,1964,Jean-Luc Godard,1960s
+192,Pierrot le Fou,1965,Jean-Luc Godard,1960s
+193,The 400 Blows,1959,François Truffaut,1950s
+194,Jules and Jim,1962,François Truffaut,1960s
+195,Day for Night,1973,François Truffaut,1970s
+196,Battle Royale,2000,Kinji Fukasaku,2000s
+197,High School,1968,Frederick Wiseman,1960s
+198,Paris is Burning,1990,Jennie Livingston,1990s
+199,Shoah,1985,Claude Lanzmann,1980s
+200,Look Back,2024,Kiyotaka Oshiyama,2020s
+201,The Matrix,1999,The Wachowskis,1990s
+202,The Social Network,2010,David Fincher,2010s
+203,Portrait of a Lady on Fire,2019,Céline Sciamma,2010s
+204,Bicycle Thieves,1948,Vittorio De Sica,1940s
+205,Taxi Driver,1976,Martin Scorsese,1970s
+206,Sunset Boulevard,1950,Billy Wilder,1950s
+207,Modern Times,1936,Charlie Chaplin,1930s
+208,Rear Window,1954,Alfred Hitchcock,1950s
+209,City Lights,1931,Charlie Chaplin,1930s
+210,The Silence of the Lambs,1991,Jonathan Demme,1990s
+211,Mulholland Drive,2001,David Lynch,2000s
+212,Fight Club,1999,David Fincher,1990s
+213,M,1931,Fritz Lang,1930s
+214,The Apartment,1960,Billy Wilder,1960s
+215,The Thing,1982,John Carpenter,1980s
+216,Alien,1979,Ridley Scott,1970s
+217,Amadeus,1984,Miloš Forman,1980s
+218,Inglourious Basterds,2009,Quentin Tarantino,2000s
+219,Pulp Fiction,1994,Quentin Tarantino,1990s
+220,The Red Shoes,1948,"Michael Powell, Emeric Pressburger",1940s
+221,Double Indemnity,1944,Billy Wilder,1940s
+222,Playtime,1967,Jacques Tati,1960s
+223,A Clockwork Orange,1971,Stanley Kubrick,1970s
+224,Chungking Express,1994,Wong Kar-wai,1990s
+225,The Elephant Man,1980,David Lynch,1980s
+226,Lawrence of Arabia,1962,David Lean,1960s
+227,Raging Bull,1980,Martin Scorsese,1980s
+228,Casablanca,1942,Michael Curtiz,1940s
+229,Psycho,1960,Alfred Hitchcock,1960s
+230,Rashomon,1950,Akira Kurosawa,1950s
+231,Citizen Kane,1941,Orson Welles,1940s
+232,All About Eve,1950,Joseph L. Mankiewicz,1950s
+233,The Third Man,1949,Carol Reed,1940s
+234,Singing in the Rain,1952,"Stanley Donen, Gene Kelly",1950s
+235,Some Like It Hot,1959,Billy Wilder,1950s
+236,Touch of Evil,1958,Orson Welles,1950s
+237,North by Northwest,1959,Alfred Hitchcock,1950s
+238,Vertigo,1958,Alfred Hitchcock,1950s
+239,The Searchers,1956,John Ford,1950s
+240,Sweet Smell of Success,1957,Alexander Mackendrick,1950s
+241,Anatomy of a Murder,1959,Otto Preminger,1950s
+242,Rio Bravo,1959,Howard Hawks,1950s
+243,Wild Strawberries,1957,Ingmar Bergman,1950s
+244,The Seventh Seal,1957,Ingmar Bergman,1950s
+245,Nights of Cabiria,1957,Federico Fellini,1950s
+246,La Strada,1954,Federico Fellini,1950s
+247,8 1/2,1963,Federico Fellini,1960s
+248,La Dolce Vita,1960,Federico Fellini,1960s
+249,L'Avventura,1960,Michelangelo Antonioni,1960s
+250,L'Eclisse,1962,Michelangelo Antonioni,1960s
+251,Red Desert,1964,Michelangelo Antonioni,1960s
+252,Blow-Up,1966,Michelangelo Antonioni,1960s
+253,Last Year at Marienbad,1961,Alain Resnais,1960s
+254,Hiroshima Mon Amour,1959,Alain Resnais,1950s
+255,The 400 Blows,1959,François Truffaut,1950s
+256,Jules and Jim,1962,François Truffaut,1960s
+257,Day for Night,1973,François Truffaut,1970s
+258,Breathless,1960,Jean-Luc Godard,1960s
+259,Contempt,1963,Jean-Luc Godard,1960s
+260,Band of Outsiders,1964,Jean-Luc Godard,1960s
+261,Pierrot le Fou,1965,Jean-Luc Godard,1960s
+262,Vivre Sa Vie,1962,Jean-Luc Godard,1960s
+263,Alphaville,1965,Jean-Luc Godard,1960s
+264,Weekend,1967,Jean-Luc Godard,1960s
+265,Cleo from 5 to 7,1962,Agnès Varda,1960s
+266,Vagabond,1985,Agnès Varda,1980s
+267,Le Bonheur,1965,Agnès Varda,1960s
+268,The Young Girls of Rochefort,1967,Jacques Demy,1960s
+269,The Umbrellas of Cherbourg,1964,Jacques Demy,1960s
+270,Belle de Jour,1967,Luis Buñuel,1960s
+271,The Discreet Charm of the Bourgeoisie,1972,Luis Buñuel,1970s
+272,That Obscure Object of Desire,1977,Luis Buñuel,1970s
+273,Viridiana,1961,Luis Buñuel,1960s
+274,The Exterminating Angel,1962,Luis Buñuel,1960s
+275,Los Olvidados,1950,Luis Buñuel,1950s
+276,Persona,1966,Ingmar Bergman,1960s
+277,Cries and Whispers,1972,Ingmar Bergman,1970s
+278,Autumn Sonata,1978,Ingmar Bergman,1970s
+279,Fanny and Alexander,1982,Ingmar Bergman,1980s
+280,Through a Glass Darkly,1961,Ingmar Bergman,1960s
+281,Winter Light,1963,Ingmar Bergman,1960s
+282,The Silence,1963,Ingmar Bergman,1960s
+283,Shame,1968,Ingmar Bergman,1960s
+284,Hour of the Wolf,1968,Ingmar Bergman,1960s
+285,Stalker,1979,Andrei Tarkovsky,1970s
+286,Solaris,1972,Andrei Tarkovsky,1970s
+287,Andrei Rublev,1966,Andrei Tarkovsky,1960s
+288,Mirror,1975,Andrei Tarkovsky,1970s
+289,Ivan's Childhood,1962,Andrei Tarkovsky,1960s
+290,Nostalghia,1983,Andrei Tarkovsky,1980s
+291,The Sacrifice,1986,Andrei Tarkovsky,1980s
+292,Seven Samurai,1954,Akira Kurosawa,1950s
+293,Ikiru,1952,Akira Kurosawa,1950s
+294,High and Low,1963,Akira Kurosawa,1960s
+295,Throne of Blood,1957,Akira Kurosawa,1950s
+296,Yojimbo,1961,Akira Kurosawa,1960s
+297,Sanjuro,1962,Akira Kurosawa,1960s
+298,Kagemusha,1980,Akira Kurosawa,1980s
+299,Ran,1985,Akira Kurosawa,1980s
+300,Dreams,1990,Akira Kurosawa,1990s
+301,Red Beard,1965,Akira Kurosawa,1960s
+302,Kagemusha,1980,Akira Kurosawa,1980s
+303,Dersu Uzala,1975,Akira Kurosawa,1970s
+304,Stray Dog,1949,Akira Kurosawa,1940s
+305,The Hidden Fortress,1958,Akira Kurosawa,1950s
+306,High and Low,1963,Akira Kurosawa,1960s
+307,Late Autumn,1960,Yasujirō Ozu,1960s
+308,Early Summer,1951,Yasujirō Ozu,1950s
+309,An Autumn Afternoon,1962,Yasujirō Ozu,1960s
+310,"I Was Born, But...",1932,Yasujirō Ozu,1930s
+311,Floating Weeds,1959,Yasujirō Ozu,1950s
+312,Good Morning,1959,Yasujirō Ozu,1950s
+313,Sansho the Bailiff,1954,Kenji Mizoguchi,1950s
+314,Ugetsu,1953,Kenji Mizoguchi,1950s
+315,The Life of Oharu,1952,Kenji Mizoguchi,1950s
+316,The Story of the Last Chrysanthemums,1939,Kenji Mizoguchi,1930s
+317,Sound of the Mountain,1954,Mikio Naruse,1950s
+318,Floating Clouds,1955,Mikio Naruse,1950s
+319,Repast,1951,Mikio Naruse,1950s
+320,Yearning,1964,Mikio Naruse,1960s
+321,Pitfall,1962,Hiroshi Teshigahara,1960s
+322,The Face of Another,1966,Hiroshi Teshigahara,1960s
+323,Antonio Das Mortes,1969,Glauber Rocha,1960s
+324,"Black God, White Devil",1964,Glauber Rocha,1960s
+325,Entranced Earth,1967,Glauber Rocha,1960s
+326,Barren Lives,1963,Nelson Pereira dos Santos,1960s
+327,Central Station,1998,Walter Salles,1990s
+328,Pixote,1980,Héctor Babenco,1980s
+329,Macunaíma,1969,Joaquim Pedro de Andrade,1960s
+330,Carandiru,2003,Héctor Babenco,2000s
+331,Nine Queens,2000,Fabián Bielinsky,2000s
+332,The Secret in Their Eyes,2009,Juan José Campanella,2000s
+333,Wild Tales,2014,Damián Szifron,2010s
+334,Holy Mountain,1973,Alejandro Jodorowsky,1970s
+335,El Topo,1970,Alejandro Jodorowsky,1970s
+336,Santa Sangre,1989,Alejandro Jodorowsky,1980s
+337,Amores Perros,2000,Alejandro González Iñárritu,2000s
+338,Y Tu Mamá También,2001,Alfonso Cuarón,2000s
+339,Pan's Labyrinth,2006,Guillermo del Toro,2000s
+340,The Exterminating Angel,1962,Luis Buñuel,1960s
+341,The Young and the Damned,1950,Luis Buñuel,1950s
+342,Viridiana,1961,Luis Buñuel,1960s
+343,Simon of the Desert,1965,Luis Buñuel,1960s
+344,Nazarin,1959,Luis Buñuel,1950s
+345,Canoa: A Shameful Memory,1976,Felipe Cazals,1970s
+346,Macario,1960,Roberto Gavaldón,1960s
+347,The Pearl,1947,Emilio Fernández,1940s
+348,Enamorada,1946,Emilio Fernández,1940s
+349,Black Girl,1966,Ousmane Sembène,1960s
+350,Xala,1975,Ousmane Sembène,1970s
+351,Moolaadé,2004,Ousmane Sembène,2000s
+352,Touki Bouki,1973,Djibril Diop Mambéty,1970s
+353,Hyenas,1992,Djibril Diop Mambéty,1990s
+354,Yaaba,1989,Idrissa Ouedraogo,1980s
+355,Tilaï,1990,Idrissa Ouedraogo,1990s
+356,Brightness,1987,Souleymane Cissé,1980s
+357,Silences of the Palace,1994,Moufida Tlatli,1990s
+358,Cairo Station,1958,Youssef Chahine,1950s
+359,The Land,1969,Youssef Chahine,1960s
+360,The Mummy,1969,Shadi Abdel Salam,1960s
+361,The Battle of Algiers,1966,Gillo Pontecorvo,1960s
+362,Lion of the Desert,1981,Moustapha Akkad,1980s
+363,The Message,1976,Moustapha Akkad,1970s
+364,Close-Up,1990,Abbas Kiarostami,1990s
+365,Taste of Cherry,1997,Abbas Kiarostami,1990s
+366,The Wind Will Carry Us,1999,Abbas Kiarostami,1990s
+367,Where Is the Friend's House?,1987,Abbas Kiarostami,1980s
+368,Through the Olive Trees,1994,Abbas Kiarostami,1990s
+369,"Life, and Nothing More...",1992,Abbas Kiarostami,1990s
+370,Certified Copy,2010,Abbas Kiarostami,2010s
+371,The Traveler,1974,Abbas Kiarostami,1970s
+372,A Separation,2011,Asghar Farhadi,2010s
+373,About Elly,2009,Asghar Farhadi,2000s
+374,The Salesman,2016,Asghar Farhadi,2010s
+375,The White Balloon,1995,Jafar Panahi,1990s
+376,Circle,2000,Jafar Panahi,2000s
+377,Crimson Gold,2003,Jafar Panahi,2000s
+378,Offside,2006,Jafar Panahi,2000s
+379,Taxi,2015,Jafar Panahi,2010s
+380,No Bears,2022,Jafar Panahi,2020s
+381,The House Is Black,1963,Forough Farrokhzad,1960s
+382,The Cow,1969,Dariush Mehrjui,1960s
+383,The Cyclist,1987,Mohsen Makhmalbaf,1980s
+384,Time for Drunken Horses,2000,Bahman Ghobadi,2000s
+385,Turtles Can Fly,2004,Bahman Ghobadi,2000s
+386,Pather Panchali,1955,Satyajit Ray,1950s
+387,Aparajito,1956,Satyajit Ray,1950s
+388,Apur Sansar,1959,Satyajit Ray,1950s
+389,The Music Room,1958,Satyajit Ray,1950s
+390,Charulata,1964,Satyajit Ray,1960s
+391,The Big City,1963,Satyajit Ray,1960s
+392,Devi,1960,Satyajit Ray,1960s
+393,Days and Nights in the Forest,1970,Satyajit Ray,1970s
+394,Pratidwandi,1970,Satyajit Ray,1970s
+395,Company Limited,1971,Satyajit Ray,1970s
+396,The Middleman,1976,Satyajit Ray,1970s
+397,Agantuk,1991,Satyajit Ray,1990s
+398,Meghe Dhaka Tara,1960,Ritwik Ghatak,1960s
+399,Komal Gandhar,1961,Ritwik Ghatak,1960s
+400,Subarnarekha,1965,Ritwik Ghatak,1960s
+401,Red Beard,1965,Akira Kurosawa,1960s
+402,Sansho the Bailiff,1954,Kenji Mizoguchi,1950s
+403,Ugetsu,1953,Kenji Mizoguchi,1950s
+404,The Life of Oharu,1952,Kenji Mizoguchi,1950s
+405,The Story of the Last Chrysanthemums,1939,Kenji Mizoguchi,1930s
+406,Sound of the Mountain,1954,Mikio Naruse,1950s
+407,Floating Clouds,1955,Mikio Naruse,1950s
+408,Repast,1951,Mikio Naruse,1950s
+409,Yearning,1964,Mikio Naruse,1960s
+410,Pitfall,1962,Hiroshi Teshigahara,1960s
+411,The Face of Another,1966,Hiroshi Teshigahara,1960s
+412,Antonio Das Mortes,1969,Glauber Rocha,1960s
+413,"Black God, White Devil",1964,Glauber Rocha,1960s
+414,Entranced Earth,1967,Glauber Rocha,1960s
+415,Barren Lives,1963,Nelson Pereira dos Santos,1960s
+416,Central Station,1998,Walter Salles,1990s
+417,Pixote,1980,Héctor Babenco,1980s
+418,Macunaíma,1969,Joaquim Pedro de Andrade,1960s
+419,Carandiru,2003,Héctor Babenco,2000s
+420,Nine Queens,2000,Fabián Bielinsky,2000s
+421,The Secret in Their Eyes,2009,Juan José Campanella,2000s
+422,Wild Tales,2014,Damián Szifron,2010s
+423,Holy Mountain,1973,Alejandro Jodorowsky,1970s
+424,El Topo,1970,Alejandro Jodorowsky,1970s
+425,Santa Sangre,1989,Alejandro Jodorowsky,1980s
+426,Amores Perros,2000,Alejandro González Iñárritu,2000s
+427,Y Tu Mamá También,2001,Alfonso Cuarón,2000s
+428,Pan's Labyrinth,2006,Guillermo del Toro,2000s
+429,The Exterminating Angel,1962,Luis Buñuel,1960s
+430,The Young and the Damned,1950,Luis Buñuel,1950s
+431,Viridiana,1961,Luis Buñuel,1960s
+432,Simon of the Desert,1965,Luis Buñuel,1960s
+433,Nazarin,1959,Luis Buñuel,1950s
+434,Canoa: A Shameful Memory,1976,Felipe Cazals,1970s
+435,Macario,1960,Roberto Gavaldón,1960s
+436,The Pearl,1947,Emilio Fernández,1940s
+437,Enamorada,1946,Emilio Fernández,1940s
+438,Black Girl,1966,Ousmane Sembène,1960s
+439,Xala,1975,Ousmane Sembène,1970s
+440,Moolaadé,2004,Ousmane Sembène,2000s
+441,Touki Bouki,1973,Djibril Diop Mambéty,1970s
+442,Hyenas,1992,Djibril Diop Mambéty,1990s
+443,Yaaba,1989,Idrissa Ouedraogo,1980s
+444,Tilaï,1990,Idrissa Ouedraogo,1990s
+445,Brightness,1987,Souleymane Cissé,1980s
+446,Silences of the Palace,1994,Moufida Tlatli,1990s
+447,Cairo Station,1958,Youssef Chahine,1950s
+448,The Land,1969,Youssef Chahine,1960s
+449,The Mummy,1969,Shadi Abdel Salam,1960s
+450,The Battle of Algiers,1966,Gillo Pontecorvo,1960s
+451,Lion of the Desert,1981,Moustapha Akkad,1980s
+452,The Message,1976,Moustapha Akkad,1970s
+453,Close-Up,1990,Abbas Kiarostami,1990s
+454,Taste of Cherry,1997,Abbas Kiarostami,1990s
+455,The Wind Will Carry Us,1999,Abbas Kiarostami,1990s
+456,Where Is the Friend's House?,1987,Abbas Kiarostami,1980s
+457,Through the Olive Trees,1994,Abbas Kiarostami,1990s
+458,"Life, and Nothing More...",1992,Abbas Kiarostami,1990s
+459,Certified Copy,2010,Abbas Kiarostami,2010s
+460,The Traveler,1974,Abbas Kiarostami,1970s
+461,A Separation,2011,Asghar Farhadi,2010s
+462,About Elly,2009,Asghar Farhadi,2000s
+463,The Salesman,2016,Asghar Farhadi,2010s
+464,The White Balloon,1995,Jafar Panahi,1990s
+465,Circle,2000,Jafar Panahi,2000s
+466,Crimson Gold,2003,Jafar Panahi,2000s
+467,Offside,2006,Jafar Panahi,2000s
+468,Taxi,2015,Jafar Panahi,2010s
+469,No Bears,2022,Jafar Panahi,2020s
+470,The House Is Black,1963,Forough Farrokhzad,1960s
+471,The Cow,1969,Dariush Mehrjui,1960s
+472,The Cyclist,1987,Mohsen Makhmalbaf,1980s
+473,Time for Drunken Horses,2000,Bahman Ghobadi,2000s
+474,Turtles Can Fly,2004,Bahman Ghobadi,2000s
+475,Pather Panchali,1955,Satyajit Ray,1950s
+476,Aparajito,1956,Satyajit Ray,1950s
+477,Apur Sansar,1959,Satyajit Ray,1950s
+478,The Music Room,1958,Satyajit Ray,1950s
+479,Charulata,1964,Satyajit Ray,1960s
+480,The Big City,1963,Satyajit Ray,1960s
+481,Devi,1960,Satyajit Ray,1960s
+482,Days and Nights in the Forest,1970,Satyajit Ray,1970s
+483,Pratidwandi,1970,Satyajit Ray,1970s
+484,Company Limited,1971,Satyajit Ray,1970s
+485,The Middleman,1976,Satyajit Ray,1970s
+486,Agantuk,1991,Satyajit Ray,1990s
+487,Meghe Dhaka Tara,1960,Ritwik Ghatak,1960s
+488,Komal Gandhar,1961,Ritwik Ghatak,1960s
+489,Subarnarekha,1965,Ritwik Ghatak,1960s
+490,Titash Ekti Nadir Naam,1973,Ritwik Ghatak,1970s
+491,Jukti Takko Aar Gappo,1974,Ritwik Ghatak,1970s
+492,Elippathayam,1981,Adoor Gopalakrishnan,1980s
+493,Mathilukal,1990,Adoor Gopalakrishnan,1990s
+494,Vidheyan,1994,Adoor Gopalakrishnan,1990s
+495,Piravi,1989,Shaji N. Karun,1980s
+496,Vanaprastham,1999,Shaji N. Karun,1990s
+497,Pyaasa,1957,Guru Dutt,1950s
+498,Kaagaz Ke Phool,1959,Guru Dutt,1950s
+499,Sahib Bibi Aur Ghulam,1962,Abrar Alvi,1960s
+500,Guide,1965,Vijay Anand,1960s

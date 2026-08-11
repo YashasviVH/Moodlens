@@ -1,0 +1,447 @@
+Rank,Film Title,Release Year,Director(s),Decade,Poster_URL,Palette,Saturation,Brightness
+1,Harakiri,1962,Masaki Kobayashi,1960s,https://image.tmdb.org/t/p/w500/zK7HsOC7QxW1ldKIeFG8YJ5F2Eb.jpg,"['#9a988b', '#1f231d', '#bbb8a9', '#595b51', '#808074']",0.103,0.562
+2,The Human Condition III: A Soldier's Prayer,1961,Masaki Kobayashi,1960s,https://image.tmdb.org/t/p/w500/pag7gyxSFe7vTl6riHfZ5Xci6q7.jpg,"['#202d3b', '#f6ece8', '#a6b2b8', '#3a6077', '#4991af']",0.317,0.696
+3,12 Angry Men,1957,Sidney Lumet,1950s,https://image.tmdb.org/t/p/w500/ppd84D2i9W8jXmsyInGyihiSyqz.jpg,"['#fee603', '#2d2626', '#a7955a', '#177495', '#f4f3e9']",0.8,0.857
+4,Come and See,1985,Elem Klimov,1980s,https://image.tmdb.org/t/p/w500/qNbMsKVzigERgJUbwf8pKyZogpb.jpg,"['#62645f', '#96c6d6', '#121613', '#8e928f', '#383d36']",0.218,0.397
+5,Seven Samurai,1954,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg,"['#33302d', '#100f0e', '#7c7773', '#4a4744', '#dedbd9']",0.109,0.2
+7,The Godfather Part II,1974,Francis Ford Coppola,1970s,https://image.tmdb.org/t/p/w500/ecBRkXerAZqRRUfR8Lt3L3Dh6J5.jpg,"['#040202', '#7a6e66', '#4b4542', '#a99a8f', '#28201f']",0.255,0.184
+8,The Shawshank Redemption,1994,Frank Darabont,1990s,https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg,"['#e1ab63', '#100101', '#5d260f', '#ac6f33', '#f7e1bd']",0.783,0.307
+9,The Human Condition I: No Greater Love,1959,Masaki Kobayashi,1950s,https://image.tmdb.org/t/p/w500/q7godavx5XEbeVxEeqi4pmiOKdI.jpg,"['#898275', '#fbdec6', '#4e3e2f', '#bdb09b', '#6a6055']",0.225,0.649
+10,City of God,2002,"Fernando Meirelles, Kátia Lund",2000s,https://image.tmdb.org/t/p/w500/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg,"['#cb682d', '#f8ede8', '#561d1e', '#b32425', '#edb82d']",0.737,0.68
+11,The Lord of the Rings: The Return of the King,2003,Peter Jackson,2000s,https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg,"['#0e0e0e', '#c7b9a7', '#6b6258', '#3e3933', '#988d80']",0.189,0.374
+12,Schindler's List,1993,Steven Spielberg,1990s,https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg,"['#000101', '#b3b4b5', '#484748', '#818081', '#121517']",0.155,0.086
+13,The Godfather,1972,Francis Ford Coppola,1970s,https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg,"['#825e4f', '#010001', '#eeeceb', '#c7a698', '#412621']",0.183,0.133
+14,Parasite,2019,Bong Joon-ho,2010s,https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg,"['#111a1d', '#83afa5', '#1a5149', '#e8f0ea', '#4d875a']",0.464,0.425
+15,Spirited Away,2001,Hayao Miyazaki,2000s,https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg,"['#2f2621', '#ddbda5', '#010100', '#6a4c40', '#c36953']",0.195,0.231
+16,Spider-Man: Into the Spider-Verse,2018,"Bob Persichetti, Peter Ramsey, Rodney Rothman",2010s,https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg,"['#466791', '#b4d4ed', '#759ec7', '#17131e', '#273556']",0.434,0.612
+17,Yi Yi,2000,Edward Yang,2000s,https://image.tmdb.org/t/p/w500/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg,"['#9d191e', '#191010', '#f2c7d1', '#3f2323', '#8d685e']",0.509,0.376
+18,Ran,1985,Akira Kurosawa,1980s,https://image.tmdb.org/t/p/w500/dGgiXMWDcS5aJTBEFu7bmaQPNox.jpg,"['#418fb1', '#e70f1e', '#7fb3c9', '#272738', '#0b79a0']",0.645,0.611
+19,La Haine,1995,Mathieu Kassovitz,1990s,https://image.tmdb.org/t/p/w500/hY4exng4s29RzDbtQInjx9MA3PZ.jpg,"['#a9acb8', '#171d2f', '#474f63', '#7d8597', '#e7e8eb']",0.115,0.733
+20,A Brighter Summer Day,1991,Edward Yang,1990s,https://image.tmdb.org/t/p/w500/3l8fOAwiN3N5n3hHnZ51eog7Zu2.jpg,"['#f5f1e2', '#6d5e35', '#35301d', '#d1bd7b', '#aa934a']",0.46,0.541
+21,"The Good, the Bad and the Ugly",1966,Sergio Leone,1960s,https://image.tmdb.org/t/p/w500/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg,"['#55595b', '#e8e9e9', '#b4afac', '#160a07', '#9e4f29']",0.291,0.518
+22,Le Trou,1960,Jacques Becker,1960s,https://image.tmdb.org/t/p/w500/xyZhiOz5NHVBUKlpioxjwajy7pm.jpg,"['#41413f', '#eee214', '#b1bec0', '#11110f', '#777773']",0.127,0.308
+23,Cinema Paradiso,1988,Giuseppe Tornatore,1980s,https://image.tmdb.org/t/p/w500/gCI2AeMV4IHSewhJkzsur5MEp6R.jpg,"['#0f1319', '#92a5b9', '#426885', '#e9ece6', '#273646']",0.399,0.422
+24,The Dark Knight,2008,Christopher Nolan,2000s,https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg,"['#0d1625', '#90c1ce', '#41738b', '#163c55', '#bd4621']",0.657,0.341
+26,The Human Condition II: Road to Eternity,1959,Masaki Kobayashi,1950s,https://image.tmdb.org/t/p/w500/7jfv1C4t06VGenQxf3HbmLVmUHZ.jpg,"['#4e3643', '#c9bcad', '#695c62', '#fadec6', '#938c89']",0.203,0.631
+27,There Will Be Blood,2007,Paul Thomas Anderson,2000s,https://image.tmdb.org/t/p/w500/fa0RDkAlCec0STeMNAhPaF89q6U.jpg,"['#010001', '#d79b57', '#331317', '#e4d9b9', '#7f4138']",0.28,0.146
+28,GoodFellas,1990,Martin Scorsese,1990s,https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg,"['#020101', '#d7e2e7', '#4e3c3a', '#7498ad', '#ba8371']",0.203,0.171
+29,The Battle of Algiers,1966,Gillo Pontecorvo,1960s,https://image.tmdb.org/t/p/w500/2p3AFtOHFvP6OeVMqlnL1zLKOqL.jpg,"['#fcfcfc', '#68696a', '#c43135', '#b6acad', '#222324']",0.119,0.792
+30,The Cranes Are Flying,1957,Mikhail Kalatozov,1950s,https://image.tmdb.org/t/p/w500/foXYOdXEJ0rvtTDo4LLnsUnvPLB.jpg,"['#f3f1dd', '#98744c', '#5f9dad', '#4d3129', '#bec4b0']",0.311,0.712
+32,Andrei Rublev,1966,Andrei Tarkovsky,1960s,https://image.tmdb.org/t/p/w500/jUihkn16SwPPIjuOyo6orHWUep6.jpg,"['#f3f4f4', '#7b7a77', '#b9b19a', '#161616', '#444444']",0.015,0.8
+33,Interstellar,2014,Christopher Nolan,2010s,https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg,"['#d2b79e', '#121e2c', '#f6e7d4', '#3c4e58', '#71797b']",0.297,0.529
+34,It's a Wonderful Life,1946,Frank Capra,1940s,https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg,"['#fdfdfd', '#4d7077', '#b33d2c', '#161921', '#e1b87a']",0.147,0.894
+35,Apocalypse Now,1979,Francis Ford Coppola,1970s,https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg,"['#ea7f44', '#471c1f', '#f6e6ce', '#a7292d', '#060303']",0.528,0.428
+36,The Passion of Joan of Arc,1928,Carl Theodor Dreyer,1920s,https://image.tmdb.org/t/p/w500/tAgV9yxY6AC1bsPt3qJJQpD4s8.jpg,"['#e0dfde', '#535151', '#a9a5a4', '#292828', '#b14749']",0.035,0.589
+37,Whiplash,2014,Damien Chazelle,2010s,https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg,"['#010103', '#ced9e3', '#13191f', '#5f6f83', '#ac1219']",0.33,0.11
+38,Sansho the Bailiff,1954,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/cOBsWxFtEoqXIPx4JZP5E7g1WEo.jpg,"['#161716', '#b4bcaf', '#717570', '#d3d6d1', '#454945']",0.059,0.621
+39,Stalker,1979,Andrei Tarkovsky,1970s,https://image.tmdb.org/t/p/w500/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg,"['#435d55', '#adbaa5', '#8b9f8e', '#dcdfc9', '#698275']",0.168,0.621
+40,The Empire Strikes Back,1980,Irvin Kershner,1980s,https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg,"['#2d4d7e', '#8a8ea5', '#232021', '#6c4d45', '#d2d4d6']",0.329,0.446
+41,Do the Right Thing,1989,Spike Lee,1980s,https://image.tmdb.org/t/p/w500/63rmSDPahrH7C1gEFYzRuIBAN9W.jpg,"['#1657a4', '#b5bec7', '#94524d', '#211e33', '#d4d52b']",0.718,0.629
+42,Nobody Knows,2004,Hirokazu Kore-eda,2000s,https://image.tmdb.org/t/p/w500/kDUUdWrbBBVqzSmm27pHFJcTvCU.jpg,"['#374857', '#b79e99', '#e8dedd', '#545f6f', '#9b6f5f']",0.326,0.55
+43,Barry Lyndon,1975,Stanley Kubrick,1970s,https://image.tmdb.org/t/p/w500/znfLskGQnXYB2xcOGM9eInRHPAV.jpg,"['#fefefe', '#050203', '#5a5959', '#ca343a', '#b3afaf']",0.206,0.734
+44,The Pianist,2002,Roman Polanski,2000s,https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg,"['#020000', '#e0ac6c', '#ad7447', '#6c3c23', '#310e08']",0.364,0.156
+45,Nights of Cabiria,1957,Federico Fellini,1950s,https://image.tmdb.org/t/p/w500/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg,"['#020102', '#dc924d', '#835b3b', '#362f28', '#f4f0ea']",0.377,0.213
+46,Farewell My Concubine,1993,Chen Kaige,1990s,https://image.tmdb.org/t/p/w500/f54hNIiHNINw3JiUJB2XaQl5wCN.jpg,"['#232439', '#ebeae5', '#506aa8', '#bbacb5', '#a73a38']",0.148,0.836
+47,Princess Mononoke,1997,Hayao Miyazaki,1990s,https://image.tmdb.org/t/p/w500/cMYCDADoLKLbB83g4WnJegaZimC.jpg,"['#757b6d', '#e1e2c6', '#1b201d', '#464748', '#959f96']",0.182,0.532
+48,Once Upon a Time in the West,1968,Sergio Leone,1960s,https://image.tmdb.org/t/p/w500/qbYgqOczabWNn2XKwgMtVrntD6P.jpg,"['#f5f5ef', '#090709', '#4d413c', '#9c7151', '#c4b09b']",0.263,0.509
+50,Persona,1966,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/yPTntWP9Wvew8vHN0jB7Z1EvEUN.jpg,"['#696460', '#e6e5e3', '#4d4844', '#2d2b27', '#908a86']",0.102,0.341
+51,The Lord of the Rings: The Fellowship of the Ring,2001,Peter Jackson,2000s,https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg,"['#86764a', '#131105', '#b7a67a', '#dbd3b7', '#504923']",0.464,0.499
+52,Sátántangó,1994,Béla Tarr,1990s,https://image.tmdb.org/t/p/w500/y38z0v4HJ12MHiKddLEoFlvPiBt.jpg,"['#dcdcdc', '#1d1d1d', '#a2a2a2', '#353535', '#6c6c6c']",0.0,0.33
+53,Perfect Blue,1997,Satoshi Kon,1990s,https://image.tmdb.org/t/p/w500/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg,"['#10192b', '#4d597f', '#213251', '#030408', '#b2b9c3']",0.504,0.232
+54,Paper Moon,1973,Peter Bogdanovich,1970s,https://image.tmdb.org/t/p/w500/3GHG0kTcBWHKdXjj3RdK8GjBCd6.jpg,"['#020c50', '#ede0e2', '#9a6b5a', '#c49e8d', '#4f393d']",0.744,0.455
+55,Scenes from a Marriage,1974,Ingmar Bergman,1970s,https://image.tmdb.org/t/p/w500/ArKEdvJesIktFX8OAhcdKAOLl6I.jpg,"['#b8b5a4', '#1d2826', '#9e8e78', '#726b57', '#c9c6b0']",0.141,0.704
+56,Sherlock Jr.,1924,Buster Keaton,1920s,https://image.tmdb.org/t/p/w500/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg,"['#535353', '#c2c2c2', '#e9e9e9', '#111111', '#8a8a8a']",0.0,0.636
+57,"Paris, Texas",1984,Wim Wenders,1980s,https://image.tmdb.org/t/p/w500/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg,"['#070704', '#f1e7d0', '#cb5f32', '#5e4c41', '#d0b28f']",0.339,0.33
+58,Good Will Hunting,1997,Gus Van Sant,1990s,https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg,"['#dc9725', '#4b3f28', '#9c6d34', '#0c0f0a', '#dab982']",0.608,0.496
+59,A Separation,2011,Asghar Farhadi,2010s,https://image.tmdb.org/t/p/w500/xQadpnoLokxzN3hRpCPbBGpxsiz.jpg,"['#9f7760', '#301e16', '#dc9e84', '#694639', '#f4ebe6']",0.456,0.471
+60,Swing Girls,2004,Shinobu Yaguchi,2000s,https://image.tmdb.org/t/p/w500/5pAfMXqcaUjr0dBuOhLpTRbtZqa.jpg,"['#0678c0', '#925c58', '#131821', '#e4e3e6', '#58a1d6']",0.624,0.685
+61,Oldboy,2003,Park Chan-wook,2000s,https://image.tmdb.org/t/p/w500/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg,"['#cbcfd4', '#160c18', '#687483', '#9d3340', '#3b2e38']",0.518,0.268
+62,Apur Sansar,1959,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg,"['#777779', '#1c1b1d', '#9d9ea1', '#eab845', '#38383b']",0.099,0.423
+63,One Flew Over the Cuckoo's Nest,1975,Miloš Forman,1970s,https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg,"['#f8f8f6', '#5e4b4d', '#0c0d0e', '#958e8d', '#d3cfcc']",0.049,0.786
+64,Ikiru,1952,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg,"['#656668', '#272425', '#f7f7f7', '#3e3d3f', '#8e8f92']",0.068,0.255
+66,Woman in the Dunes,1964,Hiroshi Teshigahara,1960s,https://image.tmdb.org/t/p/w500/xiBr3bIT2xpbuIKo5bLK7ebP4O1.jpg,"['#fefefe', '#040404', '#888888', '#c9c9c9', '#434343']",0.0,0.761
+67,Mirror,1975,Andrei Tarkovsky,1970s,https://image.tmdb.org/t/p/w500/AttDP5OEsMxtHPPN7Z92p2Ntnmd.jpg,"['#34312b', '#e9eae7', '#1b1413', '#a2a089', '#5a584b']",0.271,0.199
+68,Modern Times,1936,Charlie Chaplin,1930s,https://image.tmdb.org/t/p/w500/7uoiKOEjxBBW0AgDGQWrlfGQ90w.jpg,"['#f3ba6d', '#331819', '#c08059', '#f8ece6', '#954035']",0.506,0.703
+69,Rear Window,1954,Alfred Hitchcock,1950s,https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg,"['#2f1713', '#a89f40', '#cdc796', '#731e19', '#585c49']",0.601,0.368
+70,Monster,2023,Hirokazu Kore-eda,2020s,https://image.tmdb.org/t/p/w500/kvUJUyUGOhEoiWWNH04IXoExPE2.jpg,"['#b2c3c4', '#6e6e46', '#819591', '#060803', '#3d3a1e']",0.249,0.532
+71,City Lights,1931,Charlie Chaplin,1930s,https://image.tmdb.org/t/p/w500/ugmakEL5y294I5bXgiBqApuZpwc.jpg,"['#393d3d', '#adaa9f', '#6f716c', '#0c0e0e', '#dad6cd']",0.093,0.386
+72,Grave of the Fireflies,1988,Isao Takahata,1980s,https://image.tmdb.org/t/p/w500/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg,"['#040101', '#d1ba86', '#9e7143', '#cfdad1', '#3f261f']",0.393,0.184
+74,Pather Panchali,1955,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/frZj5djlU9hFEjMcL21RJZVuG5O.jpg,"['#181719', '#848486', '#c9cacd', '#ecb943', '#525255']",0.104,0.4
+75,The Silence of the Lambs,1991,Jonathan Demme,1990s,https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg,"['#d3d1d2', '#b75422', '#8e93a2', '#0d080c', '#3d4660']",0.258,0.526
+76,Neon Genesis Evangelion: The End of Evangelion,1997,Hideaki Anno,1990s,https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg,"['#e6e0d5', '#3f3379', '#1a0f23', '#a189b2', '#d06058']",0.375,0.592
+77,Late Spring,1949,Yasujirō Ozu,1940s,https://image.tmdb.org/t/p/w500/iNtRSY2AGjW1VDXDR79bKsNUdus.jpg,"['#a59fa1', '#4f4b49', '#c4c3c5', '#7b7778', '#11100f']",0.048,0.599
+78,Sunset Boulevard,1950,Billy Wilder,1950s,https://image.tmdb.org/t/p/w500/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg,"['#d7ab87', '#1d1d23', '#d93725', '#f5e5d6', '#7b574a']",0.501,0.693
+79,Spider-Man: Across the Spider-Verse,2023,"Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",2020s,https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg,"['#b53336', '#f0841f', '#1b0a16', '#dfb1a7', '#663673']",0.654,0.538
+80,Mulholland Drive,2001,David Lynch,2000s,https://image.tmdb.org/t/p/w500/x7A59t6ySylr1L7aubOQEA480vM.jpg,"['#050404', '#a55933', '#0883c3', '#eeb566', '#e1e4dc']",0.396,0.321
+81,Fight Club,1999,David Fincher,1990s,https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg,"['#080402', '#eeb2a2', '#e4b13a', '#463510', '#a46c2e']",0.588,0.513
+82,Tokyo Story,1953,Yasujirō Ozu,1950s,https://image.tmdb.org/t/p/w500/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg,"['#2b2b2b', '#acacac', '#848484', '#d0d0d0', '#525252']",0.0,0.429
+83,In the Mood for Love,2000,Wong Kar-wai,2000s,https://image.tmdb.org/t/p/w500/iYypPT4bhqXfq1b6EnmxvRt6b2Y.jpg,"['#67161b', '#db7a33', '#0e0707', '#e5c48d', '#a03526']",0.669,0.45
+84,Psycho,1960,Alfred Hitchcock,1960s,https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg,"['#789cb3', '#131a2b', '#d5ab75', '#4d4951', '#ebd3ce']",0.473,0.459
+85,M,1931,Fritz Lang,1930s,https://image.tmdb.org/t/p/w500/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg,"['#000000', '#d38952', '#ecb37a', '#b54d28', '#6e361e']",0.261,0.27
+86,Taxi Driver,1976,Martin Scorsese,1970s,https://image.tmdb.org/t/p/w500/ekstpH614fwDX8DUln1a2Opz0N8.jpg,"['#09070d', '#f0cc07', '#a04e1d', '#a8b7b0', '#2f585f']",0.587,0.32
+87,The Apartment,1960,Billy Wilder,1960s,https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg,"['#d61000', '#fdfaf9', '#140505', '#bc5e59', '#ddb9b6']",0.88,0.831
+88,Bicycle Thieves,1948,Vittorio De Sica,1940s,https://image.tmdb.org/t/p/w500/iPdVqIpmR3bRvOQJPrn4pr2KR3q.jpg,"['#f6f4dc', '#675357', '#e3d4c1', '#c2b0ad', '#a38b77']",0.153,0.876
+89,The Thing,1982,John Carpenter,1980s,https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg,"['#0f6395', '#94c7e7', '#07182b', '#4d96be', '#d2e8fa']",0.555,0.714
+90,Alien,1979,Ridley Scott,1970s,https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg,"['#010000', '#e5e7d9', '#6a7054', '#c1ba78', '#27412b']",0.134,0.057
+91,Amadeus,1984,Miloš Forman,1980s,https://image.tmdb.org/t/p/w500/gQRfiyfGvr1az0quaYyMram3Aqt.jpg,"['#030305', '#743749', '#a5737f', '#272629', '#daccce']",0.425,0.22
+92,Inglourious Basterds,2009,Quentin Tarantino,2000s,https://image.tmdb.org/t/p/w500/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg,"['#fbfaf9', '#962620', '#171819', '#be9c8e', '#585650']",0.245,0.684
+93,Pulp Fiction,1994,Quentin Tarantino,1990s,https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg,"['#d12a19', '#18110d', '#bd977d', '#f4da0d', '#614c4b']",0.551,0.483
+94,The Red Shoes,1948,"Michael Powell, Emeric Pressburger",1940s,https://image.tmdb.org/t/p/w500/vPvpBWFWDvEXuQBkoYgA6A89GVp.jpg,"['#fcfcf4', '#d9321d', '#21130d', '#ba7755', '#edcca2']",0.154,0.933
+95,Fanny and Alexander,1982,Ingmar Bergman,1980s,https://image.tmdb.org/t/p/w500/q8jlA3Wc1Z987hNKRFA44g5OugC.jpg,"['#bfb9b2', '#654a3f', '#271f1f', '#fafaf9', '#9f8170']",0.239,0.54
+96,Double Indemnity,1944,Billy Wilder,1940s,https://image.tmdb.org/t/p/w500/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg,"['#080808', '#e6e7e8', '#9a9a9a', '#2b2b2a', '#626261']",0.009,0.223
+97,Playtime,1967,Jacques Tati,1960s,https://image.tmdb.org/t/p/w500/kQOrS0DLUXYsqPMedM2G6NJcJBq.jpg,"['#d7d5c8', '#429f80', '#b8bbae', '#5c605a', '#8da594']",0.107,0.803
+98,A Clockwork Orange,1971,Stanley Kubrick,1970s,https://image.tmdb.org/t/p/w500/4sHeTAp65WrSSuc05nRBKddhBxO.jpg,"['#fafaf8', '#060302', '#dd6620', '#734a1f', '#baae9a']",0.153,0.806
+99,Chungking Express,1994,Wong Kar-wai,1990s,https://image.tmdb.org/t/p/w500/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg,"['#597758', '#a0ae7f', '#5ca8b5', '#e4eed1', '#2a4327']",0.37,0.522
+100,The Elephant Man,1980,David Lynch,1980s,https://image.tmdb.org/t/p/w500/u0wpPYjuSt8DIe1Y3Vapnh8jcKE.jpg,"['#282828', '#a0a09f', '#0a0a0a', '#626261', '#d7d7d4']",0.008,0.211
+102,A Woman Under the Influence,1974,John Cassavetes,1970s,https://image.tmdb.org/t/p/w500/6EJ4JoTxnH1QmGTE9pPzgtW1cLW.jpg,"['#9a676a', '#f8f7f7', '#050505', '#2a2323', '#694849']",0.204,0.493
+103,Nayakan,1987,Mani Ratnam,1980s,https://image.tmdb.org/t/p/w500/yiECnemRYjTBog6rabcOy4Htjic.jpg,"['#020102', '#c6b7a9', '#423934', '#817366', '#f5eee5']",0.176,0.247
+104,The Lord of the Rings: The Two Towers,2002,Peter Jackson,2000s,https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg,"['#5d452c', '#d8b47c', '#1d0d09', '#f5e4c5', '#a57d4d']",0.52,0.53
+105,Memories of Murder,2003,Bong Joon-ho,2000s,https://image.tmdb.org/t/p/w500/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg,"['#0c1411', '#919a9b', '#546361', '#374641', '#1e2a25']",0.37,0.196
+106,Grave of the Fireflies,1988,Isao Takahata,1980s,https://image.tmdb.org/t/p/w500/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg,"['#040101', '#d1ba86', '#9e7143', '#cfdad1', '#3f261f']",0.393,0.184
+107,The Shining,1980,Stanley Kubrick,1980s,https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg,"['#fedd00', '#4e471c', '#040302', '#918628', '#cab823']",0.944,0.885
+108,Incendies,2010,Denis Villeneuve,2010s,https://image.tmdb.org/t/p/w500/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg,"['#130302', '#dc031d', '#520f0f', '#f5dddf', '#95121a']",0.899,0.536
+109,La La Land,2016,Damien Chazelle,2010s,https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg,"['#221668', '#090632', '#e8e7ed', '#421da9', '#8f7d6b']",0.829,0.35
+112,Cure,1997,Kiyoshi Kurosawa,1990s,https://image.tmdb.org/t/p/w500/xNVJr9q6AtSbjosS6Ed9YirOkSo.jpg,"['#2b1d16', '#0d0907', '#65564c', '#c1bdb7', '#48382e']",0.396,0.159
+113,Wild Strawberries,1957,Ingmar Bergman,1950s,https://image.tmdb.org/t/p/w500/iyTD2QnySNMPUPE3IedZQipSWfz.jpg,"['#1d1513', '#fcfcfc', '#908583', '#cec7c5', '#544b49']",0.171,0.519
+115,L'Avventura,1960,Michelangelo Antonioni,1960s,https://image.tmdb.org/t/p/w500/7kUXAS8K7Ihw1T1mhARjnLuMVk3.jpg,"['#e8eeef', '#72abc6', '#b5d1de', '#92bed2', '#d1e1e8']",0.09,0.913
+116,Princess Mononoke,1997,Hayao Miyazaki,1990s,https://image.tmdb.org/t/p/w500/cMYCDADoLKLbB83g4WnJegaZimC.jpg,"['#757b6d', '#e1e2c6', '#1b201d', '#464748', '#959f96']",0.182,0.532
+117,Full Metal Jacket,1987,Stanley Kubrick,1980s,https://image.tmdb.org/t/p/w500/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg,"['#fefefe', '#634436', '#cbca99', '#140e0d', '#928469']",0.101,0.817
+118,Before Sunrise,1995,Richard Linklater,1990s,https://image.tmdb.org/t/p/w500/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg,"['#f2ecd1', '#864929', '#bda47f', '#3b190c', '#6e787d']",0.327,0.747
+119,Before Sunset,2004,Richard Linklater,2000s,https://image.tmdb.org/t/p/w500/4sW5XH9ZfYXpvFzev00S1IGAEbg.jpg,"['#010101', '#cba343', '#f4f2e9', '#815b2a', '#3d2c1e']",0.22,0.187
+120,Before Midnight,2013,Richard Linklater,2010s,https://image.tmdb.org/t/p/w500/qbGKJmNUroDz75kh5Oafoall89e.jpg,"['#b1cbba', '#5c5844', '#4f9295', '#c1a05b', '#193041']",0.473,0.508
+121,Drive My Car,2021,Ryusuke Hamaguchi,2020s,https://image.tmdb.org/t/p/w500/a2lxHS6Au35k5XtFQEQW44yWHeH.jpg,"['#80766e', '#242d34', '#dacebe', '#a7383d', '#b29e96']",0.257,0.546
+122,The Zone of Interest,2023,Jonathan Glazer,2020s,https://image.tmdb.org/t/p/w500/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg,"['#010101', '#6e7f81', '#416b3f', '#303932', '#d4d7da']",0.11,0.139
+123,Eternal Sunshine of the Spotless Mind,2004,Michel Gondry,2000s,https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg,"['#094568', '#dce6ef', '#a36d57', '#ababae', '#1c2125']",0.384,0.669
+124,Amélie,2001,Jean-Pierre Jeunet,2000s,https://image.tmdb.org/t/p/w500/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg,"['#037332', '#d7b320', '#0c0e0b', '#eae8ca', '#992e09']",0.513,0.327
+125,L.A. Confidential,1997,Curtis Hanson,1990s,https://image.tmdb.org/t/p/w500/lWCgf5sD5FpMljjpkRhcC8pXcch.jpg,"['#111214', '#93786c', '#d3b7a2', '#de0303', '#463b3b']",0.348,0.288
+126,Reservoir Dogs,1992,Quentin Tarantino,1990s,https://image.tmdb.org/t/p/w500/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg,"['#040201', '#c18a56', '#cf9d68', '#cd1716', '#563226']",0.492,0.506
+127,Snatch,2000,Guy Ritchie,2000s,https://image.tmdb.org/t/p/w500/rVw4hETwiZ08HjyZgOvJcU4Hwve.jpg,"['#b98654', '#2c2b2a', '#f3e7d8', '#d4a869', '#8c5a3c']",0.439,0.647
+128,Heat,1995,Michael Mann,1990s,https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm.jpg,"['#010206', '#4f8ab6', '#125282', '#0d1f37', '#9dbfd8']",0.536,0.222
+129,Scarface,1983,Brian De Palma,1980s,https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg,"['#060606', '#f5f5f5', '#c81216', '#b19999', '#632e2f']",0.092,0.481
+130,No Country for Old Men,2007,Joel & Ethan Coen,2000s,https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg,"['#755f52', '#090809', '#e0cdb5', '#3a3431', '#b08c6d']",0.321,0.258
+131,Fargo,1996,Joel & Ethan Coen,1990s,https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg,"['#c92d2c', '#e6e2e5', '#413437', '#cca7a1', '#ae716c']",0.145,0.834
+132,The Big Lebowski,1998,Joel & Ethan Coen,1990s,https://image.tmdb.org/t/p/w500/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg,"['#04040a', '#a29795', '#775451', '#ddd8d6', '#2e292c']",0.448,0.225
+133,Vertigo,1958,Alfred Hitchcock,1950s,https://image.tmdb.org/t/p/w500/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg,"['#db4628', '#e8b5a5', '#fbf7f5', '#1a0b12', '#e2866f']",0.659,0.843
+134,North by Northwest,1959,Alfred Hitchcock,1950s,https://image.tmdb.org/t/p/w500/9zAh2tcwxPsAO2AVo0nH5DQ2VQf.jpg,"['#f4f4f4', '#1d2a33', '#cd090a', '#bab0b0', '#796e72']",0.192,0.777
+135,The Third Man,1949,Carol Reed,1940s,https://image.tmdb.org/t/p/w500/rO2Fq0AZZx9obs52KJdx4mRE8p5.jpg,"['#161718', '#5b5f63', '#020303', '#35373a', '#80878d']",0.083,0.118
+136,Chinatown,1974,Roman Polanski,1970s,https://image.tmdb.org/t/p/w500/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg,"['#181714', '#fbcf3e', '#e3e5cd', '#5d7465', '#e61339']",0.63,0.817
+137,The Great Dictator,1940,Charlie Chaplin,1940s,https://image.tmdb.org/t/p/w500/nhMXB8GTdswYMCL9nepDZymJCOr.jpg,"['#f7f2b6', '#2a2420', '#ad3932', '#67939e', '#dbb03f']",0.382,0.871
+138,Paths of Glory,1957,Stanley Kubrick,1950s,https://image.tmdb.org/t/p/w500/hGg1UCQSHlXfv2HI9bDHT2OQBam.jpg,"['#030202', '#aeddde', '#a99775', '#58412d', '#d6402e']",0.273,0.509
+139,Deer Hunter,1978,Michael Cimino,1970s,https://image.tmdb.org/t/p/w500/bbGtogDZOg09bm42KIpCXUXICkh.jpg,"['#090909', '#e6e7ea', '#979699', '#cb3420', '#493e3e']",0.058,0.224
+140,Platoon,1986,Oliver Stone,1980s,https://image.tmdb.org/t/p/w500/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg,"['#040707', '#dfd8db', '#4c654f', '#959088', '#24392c']",0.334,0.257
+141,Unforgiven,1992,Clint Eastwood,1990s,https://image.tmdb.org/t/p/w500/54roTwbX9fltg85zjsmrooXAs12.jpg,"['#010000', '#9c5b2a', '#7c2515', '#b7875d', '#3b140d']",0.378,0.091
+142,Blade Runner,1982,Ridley Scott,1980s,https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg,"['#483e39', '#e0d4b4', '#b33327', '#a28b71', '#120d0d']",0.404,0.345
+143,2001: A Space Odyssey,1968,Stanley Kubrick,1960s,https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg,"['#030406', '#768483', '#2e3f46', '#cccab8', '#dabb22']",0.267,0.276
+145,Stalker,1979,Andrei Tarkovsky,1970s,https://image.tmdb.org/t/p/w500/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg,"['#435d55', '#adbaa5', '#8b9f8e', '#dcdfc9', '#698275']",0.168,0.621
+146,Howl's Moving Castle,2004,Hayao Miyazaki,2000s,https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg,"['#70859e', '#423f46', '#6a6060', '#cfbba4', '#2f2428']",0.269,0.363
+147,Nausicaä of the Valley of the Wind,1984,Hayao Miyazaki,1980s,https://image.tmdb.org/t/p/w500/tcrkfB8SRPQCgwI88hQScua6nxh.jpg,"['#0477bd', '#eed8ae', '#4b5365', '#a18588', '#7cb4c7']",0.59,0.722
+148,My Neighbor Totoro,1988,Hayao Miyazaki,1980s,https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg,"['#35575f', '#bfb4a1', '#e9ebe1', '#60888e', '#101d21']",0.415,0.356
+149,Kiki's Delivery Service,1989,Hayao Miyazaki,1980s,https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg,"['#becfdf', '#2a4377', '#0d91d0', '#5b9acb', '#b3805f']",0.576,0.689
+150,Akira,1988,Katsuhiro Otomo,1980s,https://image.tmdb.org/t/p/w500/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg,"['#f2f4f3', '#221310', '#977474', '#b8d6e8', '#b73023']",0.191,0.832
+151,Ghost in the Shell,1995,Mamoru Oshii,1990s,https://image.tmdb.org/t/p/w500/9gC88zYUBARRSThcG93MvW14sqx.jpg,"['#6f6a60', '#c4d7d4', '#fbfcfc', '#a8958c', '#3a3c37']",0.201,0.667
+152,Neon Genesis Evangelion: The End of Evangelion,1997,Hideaki Anno,1990s,https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg,"['#e6e0d5', '#3f3379', '#1a0f23', '#a189b2', '#d06058']",0.375,0.592
+153,Your Name.,2016,Makoto Shinkai,2010s,https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg,"['#32ade1', '#bcd6e4', '#0d65ab', '#798577', '#1d4145']",0.638,0.728
+154,A Silent Voice,2016,Naoko Yamada,2010s,https://image.tmdb.org/t/p/w500/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg,"['#f2efe3', '#615f57', '#79c9e8', '#949884', '#c6cdc6']",0.265,0.822
+155,The Prestige,2006,Christopher Nolan,2000s,https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg,"['#a0928f', '#010102', '#4a596a', '#ded3cd', '#1d2228']",0.218,0.138
+156,Inception,2010,Christopher Nolan,2010s,https://image.tmdb.org/t/p/w500/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg,"['#175267', '#b4cdde', '#c2291e', '#061118', '#4e879e']",0.659,0.405
+157,Dune: Part Two,2024,Denis Villeneuve,2020s,https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg,"['#f29c32', '#542822', '#d3732d', '#9b4e27', '#290e1a']",0.74,0.71
+158,Oppenheimer,2023,Christopher Nolan,2020s,https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg,"['#621409', '#e48b23', '#200504', '#f6e088', '#a9390f']",0.869,0.387
+159,Catch Me If You Can,2002,Steven Spielberg,2000s,https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg,"['#afb0b4', '#5f5858', '#fdfdfd', '#0867a8', '#091415']",0.194,0.834
+160,Jurassic Park,1993,Steven Spielberg,1990s,https://image.tmdb.org/t/p/w500/63viWuPfYQjRYLSZSZNq7dglJP5.jpg,"['#000000', '#d4cdca', '#d20304', '#d5a90d', '#5e331d']",0.14,0.103
+161,Raiders of the Lost Ark,1981,Steven Spielberg,1980s,https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg,"['#21190f', '#ca9951', '#e5cfac', '#674526', '#ab6433']",0.594,0.492
+162,John Wick: Chapter 4,2023,Chad Stahelski,2020s,https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg,"['#46322b', '#cc9f5d', '#813d21', '#22160e', '#b65a24']",0.595,0.409
+163,Mad Max: Fury Road,2015,George Miller,2010s,https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg,"['#090705', '#19a0a2', '#f2c309', '#7d5727', '#cbaf77']",0.48,0.361
+164,Terminator 2: Judgment Day,1991,James Cameron,1990s,https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg,"['#020405', '#e2dee1', '#6d8da1', '#952526', '#1c3f53']",0.378,0.192
+165,Aliens,1986,James Cameron,1980s,https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg,"['#589dc5', '#050607', '#152f45', '#3a5f79', '#b2dae3']",0.486,0.278
+166,The Matrix,1999,The Wachowskis,1990s,https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg,"['#367e4a', '#061108', '#b3d9b8', '#194423', '#62af7a']",0.58,0.312
+167,Kill Bill: Vol. 1,2003,Quentin Tarantino,2000s,https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg,"['#030302', '#fee21f', '#c09f7f', '#926a33', '#e2ae46']",0.68,0.759
+168,Django Unchained,2012,Quentin Tarantino,2010s,https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg,"['#a39b9d', '#120e11', '#f9f8f7', '#e1352a', '#463c3e']",0.212,0.486
+169,The Grand Budapest Hotel,2014,Wes Anderson,2010s,https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg,"['#c9a79d', '#1c150e', '#e0ccc4', '#553e2d', '#99897c']",0.283,0.567
+170,Fantastic Mr. Fox,2009,Wes Anderson,2000s,https://image.tmdb.org/t/p/w500/euZyZb6iGreujYKrGyZHRddhUYh.jpg,"['#fdc604', '#b94129', '#ddbda1', '#662c15', '#bc805d']",0.803,0.828
+171,The Handmaiden,2016,Park Chan-wook,2010s,https://image.tmdb.org/t/p/w500/dLlH4aNHdnmf62umnInL8xPlPzw.jpg,"['#020307', '#b4a095', '#7a6562', '#d8dad9', '#23242e']",0.306,0.287
+172,Decision to Leave,2022,Park Chan-wook,2020s,https://image.tmdb.org/t/p/w500/zI8KZ4EdLUymWKX1YEkpZ0gtPUa.jpg,"['#233839', '#79877a', '#a7b1a1', '#ddd9c1', '#4b5e57']",0.247,0.501
+173,In the Mood for Love,2000,Wong Kar-wai,2000s,https://image.tmdb.org/t/p/w500/iYypPT4bhqXfq1b6EnmxvRt6b2Y.jpg,"['#67161b', '#db7a33', '#0e0707', '#e5c48d', '#a03526']",0.669,0.45
+174,Fallen Angels,1995,Wong Kar-wai,1990s,https://image.tmdb.org/t/p/w500/yyM9BPdwttK5LKZSLvHae7QPKo1.jpg,"['#559258', '#325332', '#d9e9d6', '#a4ca83', '#212620']",0.282,0.377
+175,Happy Together,1997,Wong Kar-wai,1990s,https://image.tmdb.org/t/p/w500/kO4KjUkQOfWSBw06Bdl7m6AlEP7.jpg,"['#171003', '#a99d63', '#896520', '#482e0b', '#cdd5b8']",0.782,0.298
+176,2046,2004,Wong Kar-wai,2000s,https://image.tmdb.org/t/p/w500/jIN65qw0Giplo4CshzMrxz204Wn.jpg,"['#361f14', '#ad7023', '#7f1f12', '#020206', '#e0bc4a']",0.814,0.18
+177,Rashomon,1950,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/ijWibsAU1iBcCD8tuIZfTmDzMVE.jpg,"['#7d7860', '#0b0d0e', '#d3bd66', '#393d3c', '#ecece8']",0.249,0.355
+178,Yojimbo,1961,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg,"['#6d634e', '#0f120f', '#cba14b', '#403c31', '#e1e0d7']",0.322,0.349
+179,Sanjuro,1962,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/zW47oIH3bc3ggmmmzTvKqM4Fqjk.jpg,"['#716753', '#0f110f', '#3f3e36', '#e0ddcb', '#ca9a44']",0.308,0.334
+180,Throne of Blood,1957,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/zaZFMNxJST0TtPd68yF7fNt1he8.jpg,"['#3a3a3a', '#f6f5f5', '#7b7676', '#bb2121', '#b9b5b5']",0.037,0.604
+181,Kagemusha,1980,Akira Kurosawa,1980s,https://image.tmdb.org/t/p/w500/fJgqj9s8HNZz9zwX6femVJn8HEB.jpg,"['#584b30', '#16130f', '#d3b645', '#ded7b7', '#807d6f']",0.319,0.44
+182,The Seventh Seal,1957,Ingmar Bergman,1950s,https://image.tmdb.org/t/p/w500/wcZ21zrOsy0b52AfAF50XpTiv75.jpg,"['#020202', '#727272', '#a1a1a1', '#474747', '#212121']",0.001,0.072
+183,Fanny and Alexander,1982,Ingmar Bergman,1980s,https://image.tmdb.org/t/p/w500/z1UxljgTyJ5amss39ycSM7fQIkt.jpg,"['#060405', '#ddbf97', '#765324', '#422713', '#ad7f44']",0.469,0.295
+184,Wild Reeds,1994,André Téchiné,1990s,https://image.tmdb.org/t/p/w500/yTBEcAsD8OoIs8thYXl7FZuUXN3.jpg,"['#1a5c3c', '#c2c1aa', '#0a1118', '#349a61', '#876f49']",0.605,0.436
+185,Cleo from 5 to 7,1962,Agnès Varda,1960s,https://image.tmdb.org/t/p/w500/oelBStY4xpguaplRv15P3Za7Xsr.jpg,"['#8e8e8e', '#b0b0b0', '#212121', '#dcdcdc', '#606060']",0.0,0.569
+187,The Rules of the Game,1939,Jean Renoir,1930s,https://image.tmdb.org/t/p/w500/rWPUbU78DDAowWjMuYDSfd3REaA.jpg,"['#503b3e', '#d3ccd0', '#bc5f30', '#1c151b', '#a9807f']",0.343,0.408
+188,Grand Illusion,1937,Jean Renoir,1930s,https://image.tmdb.org/t/p/w500/lWg41zE0FVixkNsFgxnlRyvDYv9.jpg,"['#040201', '#df3002', '#94491d', '#e9e4b1', '#4d2d13']",0.6,0.376
+189,Breathless,1960,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg,"['#7dae9b', '#5b5853', '#e7e1cd', '#1c0e13', '#db5a55']",0.372,0.689
+191,Band of Outsiders,1964,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/9oqyj79xmcypxLajJdefOtrYx64.jpg,"['#fdfcfb', '#494742', '#161513', '#8a857f', '#c7c2bc']",0.064,0.67
+192,Pierrot le Fou,1965,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/i124H6iQB4CawrgFW9aZaZs7OBO.jpg,"['#71716f', '#e3e2e1', '#3c2924', '#ad5a3e', '#b9a89a']",0.105,0.81
+193,The 400 Blows,1959,François Truffaut,1950s,https://image.tmdb.org/t/p/w500/12PuU23kkDLvTd0nb8hMlE3oShB.jpg,"['#06090a', '#9e9e9e', '#f9f9f9', '#757575', '#3b3c3c']",0.235,0.263
+194,Jules and Jim,1962,François Truffaut,1960s,https://image.tmdb.org/t/p/w500/kuFjZlcZhQFDtIjuI3GQJjsQG03.jpg,"['#f5eeda', '#121311', '#ad7b5f', '#ceb9a0', '#655038']",0.138,0.902
+195,Day for Night,1973,François Truffaut,1970s,https://image.tmdb.org/t/p/w500/e5xDrSx6zDEUlMe2dWKGhv88PDZ.jpg,"['#d2b988', '#240d07', '#e5d3ab', '#806b5a', '#e8e8db']",0.182,0.834
+196,Battle Royale,2000,Kinji Fukasaku,2000s,https://image.tmdb.org/t/p/w500/aLGKAQKgzWpJ6egyWzzC11jXBRJ.jpg,"['#110f0f', '#959393', '#c71911', '#5c5a5a', '#362626']",0.221,0.254
+197,High School,1968,Frederick Wiseman,1960s,https://image.tmdb.org/t/p/w500/tBOQVr2XfNKjUnB7O4tOM3olomr.jpg,"['#e1cf1d', '#33432f', '#f1edec', '#767765', '#d0baa3']",0.263,0.627
+198,Paris is Burning,1990,Jennie Livingston,1990s,https://image.tmdb.org/t/p/w500/90rCWH41mj9hjHUEy2SOHfuAOl3.jpg,"['#81817d', '#3c3b39', '#e3dfd8', '#b2afaa', '#d24d36']",0.061,0.583
+199,Shoah,1985,Claude Lanzmann,1980s,https://image.tmdb.org/t/p/w500/yvwF7dfSCybFcBOklUzKpE46bHM.jpg,"['#44614f', '#ced9d3', '#6d8c83', '#a0b8b5', '#293e29']",0.231,0.548
+200,Look Back,2024,Kiyotaka Oshiyama,2020s,https://image.tmdb.org/t/p/w500/4f2EcNkp1Mvp9wE5w7HKxcmACWg.jpg,"['#4f514b', '#bbb6bd', '#5f6487', '#8c8983', '#2d2c2d']",0.229,0.387
+201,The Matrix,1999,The Wachowskis,1990s,https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg,"['#367e4a', '#061108', '#b3d9b8', '#194423', '#62af7a']",0.58,0.312
+202,The Social Network,2010,David Fincher,2010s,https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg,"['#d9b799', '#0c0704', '#9b6547', '#556b9e', '#3c2a1f']",0.514,0.326
+203,Portrait of a Lady on Fire,2019,Céline Sciamma,2010s,https://image.tmdb.org/t/p/w500/rUDuOKpkKBHxx41BScqKej72iT3.jpg,"['#f0f8f4', '#2a3232', '#b6d9c5', '#b8a676', '#697465']",0.183,0.764
+204,Bicycle Thieves,1948,Vittorio De Sica,1940s,https://image.tmdb.org/t/p/w500/iPdVqIpmR3bRvOQJPrn4pr2KR3q.jpg,"['#f6f4dc', '#675357', '#e3d4c1', '#c2b0ad', '#a38b77']",0.153,0.876
+205,Taxi Driver,1976,Martin Scorsese,1970s,https://image.tmdb.org/t/p/w500/ekstpH614fwDX8DUln1a2Opz0N8.jpg,"['#09070d', '#f0cc07', '#a04e1d', '#a8b7b0', '#2f585f']",0.587,0.32
+206,Sunset Boulevard,1950,Billy Wilder,1950s,https://image.tmdb.org/t/p/w500/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg,"['#d7ab87', '#1d1d23', '#d93725', '#f5e5d6', '#7b574a']",0.501,0.693
+207,Modern Times,1936,Charlie Chaplin,1930s,https://image.tmdb.org/t/p/w500/7uoiKOEjxBBW0AgDGQWrlfGQ90w.jpg,"['#f3ba6d', '#331819', '#c08059', '#f8ece6', '#954035']",0.506,0.703
+208,Rear Window,1954,Alfred Hitchcock,1950s,https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg,"['#2f1713', '#a89f40', '#cdc796', '#731e19', '#585c49']",0.601,0.368
+211,Mulholland Drive,2001,David Lynch,2000s,https://image.tmdb.org/t/p/w500/x7A59t6ySylr1L7aubOQEA480vM.jpg,"['#050404', '#a55933', '#0883c3', '#eeb566', '#e1e4dc']",0.396,0.321
+212,Fight Club,1999,David Fincher,1990s,https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg,"['#080402', '#eeb2a2', '#e4b13a', '#463510', '#a46c2e']",0.588,0.513
+213,M,1931,Fritz Lang,1930s,https://image.tmdb.org/t/p/w500/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg,"['#000000', '#d38952', '#ecb37a', '#b54d28', '#6e361e']",0.261,0.27
+214,The Apartment,1960,Billy Wilder,1960s,https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg,"['#d61000', '#fdfaf9', '#140505', '#bc5e59', '#ddb9b6']",0.88,0.831
+226,Lawrence of Arabia,1962,David Lean,1960s,https://image.tmdb.org/t/p/w500/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg,"['#e7ebe5', '#85674e', '#f7bb27', '#281d18', '#aeb3b8']",0.394,0.803
+227,Raging Bull,1980,Martin Scorsese,1980s,https://image.tmdb.org/t/p/w500/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg,"['#f8f8f8', '#0d0b0b', '#4f4c4c', '#d02828', '#9d9c9c']",0.091,0.465
+230,Rashomon,1950,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/ijWibsAU1iBcCD8tuIZfTmDzMVE.jpg,"['#7d7860', '#0b0d0e', '#d3bd66', '#393d3c', '#ecece8']",0.249,0.355
+231,Citizen Kane,1941,Orson Welles,1940s,https://image.tmdb.org/t/p/w500/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg,"['#f1e5cc', '#485239', '#d5a951', '#0f0e0a', '#a24d20']",0.421,0.552
+233,The Third Man,1949,Carol Reed,1940s,https://image.tmdb.org/t/p/w500/rO2Fq0AZZx9obs52KJdx4mRE8p5.jpg,"['#020303', '#595c61', '#333538', '#81878d', '#141517']",0.098,0.118
+234,Singing in the Rain,1952,"Stanley Donen, Gene Kelly",1950s,https://image.tmdb.org/t/p/w500/eNBwdtG32Ff8KDaEXvF5aBaC65G.jpg,"['#b4906f', '#dbc0a7', '#886952', '#ece2d5', '#343336']",0.261,0.737
+235,Some Like It Hot,1959,Billy Wilder,1950s,https://image.tmdb.org/t/p/w500/hVIKyTK13AvOGv7ICmJjK44DTzp.jpg,"['#fdfcfc', '#273131', '#bc6c4b', '#309f80', '#dfc28d']",0.174,0.871
+236,Touch of Evil,1958,Orson Welles,1950s,https://image.tmdb.org/t/p/w500/1pvRgmfBaoMczIJBOi9gCOZ4FMC.jpg,"['#eb6d2b', '#3e2311', '#e7d3ad', '#8f6031', '#cea163']",0.748,0.867
+237,North by Northwest,1959,Alfred Hitchcock,1950s,https://image.tmdb.org/t/p/w500/9zAh2tcwxPsAO2AVo0nH5DQ2VQf.jpg,"['#f4f4f3', '#1e2a33', '#ca090a', '#bab2b2', '#7f6f72']",0.192,0.775
+239,The Searchers,1956,John Ford,1950s,https://image.tmdb.org/t/p/w500/jLBmgW0epNzJ1N9uzaVCjbyT94v.jpg,"['#412f2b', '#d97e45', '#0c0c0c', '#e2c5aa', '#875c4c']",0.431,0.477
+240,Sweet Smell of Success,1957,Alexander Mackendrick,1950s,https://image.tmdb.org/t/p/w500/akzvV8JasNrgEl5iAP9K6zPHGJe.jpg,"['#23221f', '#686e6b', '#e3c6a4', '#d2433a', '#1f414e']",0.475,0.444
+241,Anatomy of a Murder,1959,Otto Preminger,1950s,https://image.tmdb.org/t/p/w500/b2G1QSAwtBv9luhEwErIgSRaU92.jpg,"['#a23421', '#0e0807', '#d19d7c', '#541509', '#f4e8e0']",0.586,0.364
+242,Rio Bravo,1959,Howard Hawks,1950s,https://image.tmdb.org/t/p/w500/4gI4KKmoi0d3yfsF71YU3S0I5t8.jpg,"['#f0f4f3', '#975434', '#28707b', '#411e11', '#b6a488']",0.603,0.518
+243,Wild Strawberries,1957,Ingmar Bergman,1950s,https://image.tmdb.org/t/p/w500/iyTD2QnySNMPUPE3IedZQipSWfz.jpg,"['#1d1513', '#fcfcfc', '#908583', '#cec7c5', '#544b49']",0.171,0.519
+244,The Seventh Seal,1957,Ingmar Bergman,1950s,https://image.tmdb.org/t/p/w500/wcZ21zrOsy0b52AfAF50XpTiv75.jpg,"['#020202', '#727272', '#a1a1a1', '#474747', '#212121']",0.001,0.072
+245,Nights of Cabiria,1957,Federico Fellini,1950s,https://image.tmdb.org/t/p/w500/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg,"['#020102', '#dc924d', '#835b3b', '#362f28', '#f4f0ea']",0.377,0.213
+246,La Strada,1954,Federico Fellini,1950s,https://image.tmdb.org/t/p/w500/rwjbT0zlsUDMztaCcWjlWuxaEL1.jpg,"['#fdfcfc', '#251110', '#c8b2a7', '#666662', '#d83017']",0.097,0.863
+247,8 1/2,1963,Federico Fellini,1960s,https://image.tmdb.org/t/p/w500/23VIf7zNxAgaXwIlvzd3IvOd9sY.jpg,"['#efefef', '#131313', '#8b8b8b', '#4f4f4f', '#cbcbcb']",0.0,0.653
+248,La Dolce Vita,1960,Federico Fellini,1960s,https://image.tmdb.org/t/p/w500/dZ2v0DAX4aCZartCzZdg4ZinSW2.jpg,"['#e2c86e', '#282827', '#858482', '#050505', '#565654']",0.033,0.265
+249,L'Avventura,1960,Michelangelo Antonioni,1960s,https://image.tmdb.org/t/p/w500/7kUXAS8K7Ihw1T1mhARjnLuMVk3.jpg,"['#e8eeef', '#72abc6', '#b5d1de', '#92bed2', '#d1e1e8']",0.09,0.913
+250,L'Eclisse,1962,Michelangelo Antonioni,1960s,https://image.tmdb.org/t/p/w500/oXoe0Fp92Yw3mMJ9Vq0hPlaMELg.jpg,"['#f8f6ef', '#d97529', '#181417', '#6a4730', '#ada496']",0.512,0.578
+251,Red Desert,1964,Michelangelo Antonioni,1960s,https://image.tmdb.org/t/p/w500/rGcTVdyhaGzMxPPRVApXre6F7SD.jpg,"['#a4aaa6', '#bdc1bb', '#979a97', '#7a7e7e', '#b0b8b4']",0.038,0.699
+252,Blow-Up,1966,Michelangelo Antonioni,1960s,https://image.tmdb.org/t/p/w500/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg,"['#e82128', '#f3efdc', '#d77268', '#634233', '#edb7a9']",0.311,0.933
+253,Last Year at Marienbad,1961,Alain Resnais,1960s,https://image.tmdb.org/t/p/w500/syIJCqiSkGRJTlyaBtyI5jqPtE7.jpg,"['#bfbfbf', '#616161', '#919191', '#414141', '#f9f9f9']",0.0,0.449
+254,Hiroshima Mon Amour,1959,Alain Resnais,1950s,https://image.tmdb.org/t/p/w500/zieczjWnvalaxwX5EQASEx0on5f.jpg,"['#0e0e0e', '#a9a9a6', '#5a5a59', '#7f7f7e', '#353535']",0.014,0.344
+255,The 400 Blows,1959,François Truffaut,1950s,https://image.tmdb.org/t/p/w500/12PuU23kkDLvTd0nb8hMlE3oShB.jpg,"['#06090a', '#9e9e9e', '#f9f9f9', '#757575', '#3b3c3c']",0.235,0.263
+256,Jules and Jim,1962,François Truffaut,1960s,https://image.tmdb.org/t/p/w500/kuFjZlcZhQFDtIjuI3GQJjsQG03.jpg,"['#f5eeda', '#121311', '#ad7b5f', '#ceb9a0', '#655038']",0.138,0.902
+257,Day for Night,1973,François Truffaut,1970s,https://image.tmdb.org/t/p/w500/e5xDrSx6zDEUlMe2dWKGhv88PDZ.jpg,"['#d2b988', '#240d07', '#e5d3ab', '#806b5a', '#e8e8db']",0.182,0.834
+258,Breathless,1960,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg,"['#7dae9b', '#5b5853', '#e7e1cd', '#1c0e13', '#db5a55']",0.372,0.689
+259,Contempt,1963,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/kNElbRcp4Qz6wmJ9kH5vdY004Hq.jpg,"['#fefefe', '#85383c', '#ac896b', '#3e272b', '#ddcd9f']",0.292,0.675
+261,Pierrot le Fou,1965,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/i124H6iQB4CawrgFW9aZaZs7OBO.jpg,"['#71716f', '#e3e2e1', '#3c2924', '#ad5a3e', '#b9a89a']",0.105,0.81
+262,Vivre Sa Vie,1962,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/A0BjScjASfMFgyGI5sU0CwfKh3l.jpg,"['#f5edee', '#23243b', '#9a969d', '#6f6a71', '#190b0d']",0.263,0.506
+263,Alphaville,1965,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg,"['#070505', '#e8eae9', '#585751', '#aca192', '#89c5d6']",0.196,0.532
+264,Weekend,1967,Jean-Luc Godard,1960s,https://image.tmdb.org/t/p/w500/e9p8VdsAKXz1GoVXD36Lg5e3YKo.jpg,"['#e5e7cd', '#973c28', '#505f5d', '#231520', '#baab7c']",0.434,0.459
+265,Cleo from 5 to 7,1962,Agnès Varda,1960s,https://image.tmdb.org/t/p/w500/oelBStY4xpguaplRv15P3Za7Xsr.jpg,"['#8e8e8e', '#b0b0b0', '#212121', '#dcdcdc', '#606060']",0.0,0.569
+266,Vagabond,1985,Agnès Varda,1980s,https://image.tmdb.org/t/p/w500/2KFfwiPct1hwqi9dkKqoom0BenC.jpg,"['#dff1fa', '#5d4952', '#271c2e', '#ac98a7', '#866f84']",0.215,0.701
+267,Le Bonheur,1965,Agnès Varda,1960s,https://image.tmdb.org/t/p/w500/1c4GRUTFa4oxR3F1tny09tmfegO.jpg,"['#7abbe9', '#0d0c12', '#5b3524', '#b17569', '#bed3e4']",0.455,0.462
+269,The Umbrellas of Cherbourg,1964,Jacques Demy,1960s,https://image.tmdb.org/t/p/w500/tAgTf64XKK5ir7w5C7dnB53jWWG.jpg,"['#79b264', '#d4b4b5', '#7495ba', '#4b3937', '#d8a641']",0.441,0.751
+270,Belle de Jour,1967,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/iUAFECovwPA0cVV9bo4uNGLJSGL.jpg,"['#0b100c', '#ecdcbc', '#ae5a41', '#fdfcf9', '#d3b08e']",0.325,0.633
+271,The Discreet Charm of the Bourgeoisie,1972,Luis Buñuel,1970s,https://image.tmdb.org/t/p/w500/zN4ILX2x64PvT2jIOAHXxCOi5WA.jpg,"['#8f7e8c', '#dfdad7', '#0c0c0d', '#43424c', '#8e2457']",0.118,0.695
+272,That Obscure Object of Desire,1977,Luis Buñuel,1970s,https://image.tmdb.org/t/p/w500/dFo664A32kmB8JB8k04xstUN5T4.jpg,"['#9f8079', '#242223', '#bbb2b6', '#574c51', '#9aa3c4']",0.108,0.341
+273,Viridiana,1961,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/mYPuSx5JwL8AdTwS1iQW4Un1cYP.jpg,"['#070707', '#8f858a', '#5d595b', '#c9adbc', '#302e2f']",0.066,0.126
+274,The Exterminating Angel,1962,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/qqZXHvBFxUpo8Pfbyvgh4SYMiWm.jpg,"['#fce34d', '#2d2b34', '#c6c7cf', '#f89518', '#7e7767']",0.554,0.77
+275,Los Olvidados,1950,Luis Buñuel,1950s,https://image.tmdb.org/t/p/w500/cDCvmYoyqFg4CuSMtGMvCpfOIEw.jpg,"['#fbf9f8', '#4c4874', '#0e090f', '#daab83', '#a0130d']",0.278,0.757
+276,Persona,1966,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/yPTntWP9Wvew8vHN0jB7Z1EvEUN.jpg,"['#696460', '#e6e5e3', '#4d4844', '#2d2b27', '#908a86']",0.102,0.341
+277,Cries and Whispers,1972,Ingmar Bergman,1970s,https://image.tmdb.org/t/p/w500/a1bMgB09YDvvRN9SitCclUYragr.jpg,"['#030001', '#a51d26', '#601116', '#8a181f', '#2e070a']",0.922,0.127
+278,Autumn Sonata,1978,Ingmar Bergman,1970s,https://image.tmdb.org/t/p/w500/6beNbtCXv3GkzHkxkGYf38ib7v8.jpg,"['#5c3c19', '#d4c3aa', '#c18c4e', '#9d692f', '#cfaf7f']",0.511,0.701
+279,Fanny and Alexander,1982,Ingmar Bergman,1980s,https://image.tmdb.org/t/p/w500/q8jlA3Wc1Z987hNKRFA44g5OugC.jpg,"['#bfb9b2', '#654a3f', '#271f1f', '#fafaf9', '#9f8170']",0.239,0.54
+280,Through a Glass Darkly,1961,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/rYD30Fm4vAcBqk1kTsxHw1s8P29.jpg,"['#626367', '#131418', '#8b8c90', '#35363a', '#c5c5c7']",0.112,0.317
+281,Winter Light,1963,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/wDxrEssdjFWYwIZLbr06RQNcg1q.jpg,"['#efeeeb', '#42413e', '#050505', '#777572', '#b1afac']",0.03,0.238
+282,The Silence,1963,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/vbRIm9uUuSBePntaV3ot2d5QfTa.jpg,"['#121412', '#efeeef', '#235a5b', '#93331f', '#aaa6a2']",0.248,0.714
+283,Shame,1968,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/cAWLz9kFv4xc6IsEXTj2DrcqD55.jpg,"['#1691c4', '#061529', '#035583', '#d8cbc5', '#a68e83']",0.788,0.545
+284,Hour of the Wolf,1968,Ingmar Bergman,1960s,https://image.tmdb.org/t/p/w500/jSqTnEP1x1OcOglqrInYvGSF1tL.jpg,"['#f2f0f4', '#020102', '#af6098', '#c8bac7', '#474048']",0.15,0.286
+285,Stalker,1979,Andrei Tarkovsky,1970s,https://image.tmdb.org/t/p/w500/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg,"['#435d55', '#adbaa5', '#8b9f8e', '#dcdfc9', '#698275']",0.168,0.621
+286,Solaris,1972,Andrei Tarkovsky,1970s,https://image.tmdb.org/t/p/w500/pgqj7QoBPWFLLKtLEpPmFYFRMgB.jpg,"['#1c1b22', '#dbd7c7', '#d19058', '#6595a9', '#7e612d']",0.326,0.543
+287,Andrei Rublev,1966,Andrei Tarkovsky,1960s,https://image.tmdb.org/t/p/w500/jUihkn16SwPPIjuOyo6orHWUep6.jpg,"['#f3f4f4', '#7b7a77', '#b9b19a', '#161616', '#444444']",0.015,0.8
+288,Mirror,1975,Andrei Tarkovsky,1970s,https://image.tmdb.org/t/p/w500/AttDP5OEsMxtHPPN7Z92p2Ntnmd.jpg,"['#34312b', '#e9eae7', '#1b1413', '#a2a089', '#5a584b']",0.271,0.199
+289,Ivan's Childhood,1962,Andrei Tarkovsky,1960s,https://image.tmdb.org/t/p/w500/trY9ADhXgSExH3DLlFhV5C8aDtw.jpg,"['#1d1c1d', '#b0b1b3', '#4a4b4e', '#7a7b7f', '#dfdfe1']",0.049,0.413
+290,Nostalghia,1983,Andrei Tarkovsky,1980s,https://image.tmdb.org/t/p/w500/fCYSidPXp3LpDa9wlLNv0gZvjyF.jpg,"['#d0ae75', '#7f5a2f', '#533114', '#a9814d', '#edddc4']",0.565,0.589
+291,The Sacrifice,1986,Andrei Tarkovsky,1980s,https://image.tmdb.org/t/p/w500/7fvgNFzrjbnZqc0VSpY5keRfe2A.jpg,"['#f8f4f1', '#e4c31e', '#2b2a2b', '#dccbc4', '#858b98']",0.175,0.796
+292,Seven Samurai,1954,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg,"['#33302d', '#100f0e', '#7c7773', '#4a4744', '#dedbd9']",0.109,0.2
+293,Ikiru,1952,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg,"['#656668', '#272425', '#f7f7f7', '#3e3d3f', '#8e8f92']",0.068,0.255
+294,High and Low,1963,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/tgNjemQPG96uIezpiUiXFcer5ga.jpg,"['#060504', '#eed235', '#8d8277', '#463e37', '#c1bcb8']",0.266,0.358
+295,Throne of Blood,1957,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/zaZFMNxJST0TtPd68yF7fNt1he8.jpg,"['#3a3a3a', '#f6f5f5', '#7b7676', '#bb2121', '#b9b5b5']",0.037,0.604
+296,Yojimbo,1961,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg,"['#6d634e', '#0f120f', '#cba14b', '#403c31', '#e1e0d7']",0.322,0.349
+297,Sanjuro,1962,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/zW47oIH3bc3ggmmmzTvKqM4Fqjk.jpg,"['#716753', '#0f110f', '#3f3e36', '#e0ddcb', '#ca9a44']",0.308,0.334
+298,Kagemusha,1980,Akira Kurosawa,1980s,https://image.tmdb.org/t/p/w500/fJgqj9s8HNZz9zwX6femVJn8HEB.jpg,"['#584b30', '#16130f', '#d3b645', '#ded7b7', '#807d6f']",0.319,0.44
+299,Ran,1985,Akira Kurosawa,1980s,https://image.tmdb.org/t/p/w500/dGgiXMWDcS5aJTBEFu7bmaQPNox.jpg,"['#418fb1', '#e70f1e', '#7fb3c9', '#272738', '#0b79a0']",0.645,0.611
+300,Dreams,1990,Akira Kurosawa,1990s,https://image.tmdb.org/t/p/w500/ua17wrOrUjyqxuYmnUrmOVBMf4G.jpg,"['#dcd7d4', '#323f44', '#125086', '#b5906d', '#346fa6']",0.54,0.597
+301,Red Beard,1965,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/iYNH3Re0JSypoYaWvZtERUnNaJL.jpg,"['#2c2221', '#ae9b92', '#57423d', '#826f66', '#cabdb6']",0.185,0.47
+302,Kagemusha,1980,Akira Kurosawa,1980s,https://image.tmdb.org/t/p/w500/fJgqj9s8HNZz9zwX6femVJn8HEB.jpg,"['#584b30', '#16130f', '#d3b645', '#ded7b7', '#807d6f']",0.319,0.44
+303,Dersu Uzala,1975,Akira Kurosawa,1970s,https://image.tmdb.org/t/p/w500/bIOrDQ3Gg68k3qJAnRU7nIZr0BW.jpg,"['#eeebe1', '#7a665a', '#c8c5b6', '#303f3f', '#98978d']",0.121,0.8
+304,Stray Dog,1949,Akira Kurosawa,1940s,https://image.tmdb.org/t/p/w500/riBzUgeYawBDi2q9PjARjHrQM7Z.jpg,"['#c5b8b0', '#5c3f35', '#dcd6d1', '#917e67', '#151514']",0.12,0.633
+305,The Hidden Fortress,1958,Akira Kurosawa,1950s,https://image.tmdb.org/t/p/w500/olO4vMPKNIJQxhJh54TPQFwKpad.jpg,"['#d48e68', '#5c3c3b', '#bc4b29', '#0f0709', '#f0c9b6']",0.502,0.479
+307,Late Autumn,1960,Yasujirō Ozu,1960s,https://image.tmdb.org/t/p/w500/4SNjM2dUrq21TPK2faONOQ8riav.jpg,"['#8f9082', '#d8dcd8', '#333633', '#b0b7ae', '#626a63']",0.143,0.598
+308,Early Summer,1951,Yasujirō Ozu,1950s,https://image.tmdb.org/t/p/w500/qVJsIMOYT7pNEldMttuATep6mtB.jpg,"['#2c2c2b', '#efe073', '#53524f', '#8d8b81', '#080809']",0.187,0.223
+309,An Autumn Afternoon,1962,Yasujirō Ozu,1960s,https://image.tmdb.org/t/p/w500/4RtWkqywkzxonlnGBwv4RpSw4Rb.jpg,"['#2f2c28', '#c9c1ab', '#6e5441', '#fbfaf5', '#9f8865']",0.191,0.657
+310,"I Was Born, But...",1932,Yasujirō Ozu,1930s,https://image.tmdb.org/t/p/w500/yH8xsPytqsR38QAVahWSpFY7wIO.jpg,"['#525252', '#aeaeae', '#323232', '#888888', '#f5f5f5']",0.0,0.468
+311,Floating Weeds,1959,Yasujirō Ozu,1950s,https://image.tmdb.org/t/p/w500/nLepKtb48XSnPQNsuS4svbtNBY7.jpg,"['#b99990', '#d1d2d6', '#242528', '#9e584b', '#1e63aa']",0.382,0.701
+312,Good Morning,1959,Yasujirō Ozu,1950s,https://image.tmdb.org/t/p/w500/dXy2LFsE0VlHlHJU3SLBdJgrzEq.jpg,"['#1d2d25', '#b2a159', '#2f7163', '#d3e4b1', '#6d573a']",0.478,0.493
+313,Sansho the Bailiff,1954,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/cOBsWxFtEoqXIPx4JZP5E7g1WEo.jpg,"['#161716', '#b4bcaf', '#717570', '#d3d6d1', '#454945']",0.059,0.621
+314,Ugetsu,1953,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/r8RiuKTIYIJBjczBVsfeP5C00CJ.jpg,"['#7f7f7f', '#090909', '#ababab', '#5f5f5f', '#353535']",0.0,0.347
+315,The Life of Oharu,1952,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/8sIZjJdLrXPxrSERSLese1gUIwt.jpg,"['#000000', '#666573', '#efeff0', '#92919f', '#302f39']",0.045,0.088
+316,The Story of the Last Chrysanthemums,1939,Kenji Mizoguchi,1930s,https://image.tmdb.org/t/p/w500/m43EBVmYBiNC2RtcMUAag4IWsZS.jpg,"['#2c2c2a', '#848483', '#535351', '#0d0d0d', '#b0b0b0']",0.022,0.187
+317,Sound of the Mountain,1954,Mikio Naruse,1950s,https://image.tmdb.org/t/p/w500/mzdKn2Eo5rZCV3fzBjVdxAI0KM8.jpg,"['#181818', '#e3e3e3', '#616161', '#989898', '#383838']",0.0,0.264
+318,Floating Clouds,1955,Mikio Naruse,1950s,https://image.tmdb.org/t/p/w500/6nMSSTPvNG9vfyHqIXafWg6RHgU.jpg,"['#3c3d3d', '#909fa3', '#1e1f1f', '#656768', '#c9c9c9']",0.023,0.302
+319,Repast,1951,Mikio Naruse,1950s,https://image.tmdb.org/t/p/w500/cWK2cRiF2vW67XqWnGZ6GD8eTV.jpg,"['#afafb1', '#38393b', '#0e0d0f', '#757578', '#dfdfe0']",0.108,0.314
+321,Pitfall,1962,Hiroshi Teshigahara,1960s,https://image.tmdb.org/t/p/w500/KIRFXDuELVg86zDqDH0ESd9QoV.jpg,"['#fdfdfd', '#313131', '#6f6f6f', '#4b4b4b', '#ababab']",0.0,0.5
+322,The Face of Another,1966,Hiroshi Teshigahara,1960s,https://image.tmdb.org/t/p/w500/eUnFdf1Mf1b8AD3ChMPOCUfTBDQ.jpg,"['#fbfcfc', '#565656', '#252525', '#bdbebe', '#898989']",0.0,0.604
+323,Antonio Das Mortes,1969,Glauber Rocha,1960s,https://image.tmdb.org/t/p/w500/fOoqqn5A2XoPLblvAPpujRonzZm.jpg,"['#e0a829', '#0f1c1f', '#e8eae7', '#c92e17', '#693121']",0.645,0.43
+324,"Black God, White Devil",1964,Glauber Rocha,1960s,https://image.tmdb.org/t/p/w500/keNDV8nbgVLiCUyzObisEDxdAI4.jpg,"['#d5242d', '#361616', '#eceae7', '#f2d62c', '#6b6768']",0.712,0.733
+325,Entranced Earth,1967,Glauber Rocha,1960s,https://image.tmdb.org/t/p/w500/kuBU2eGzZyCBYxChYBUGbyTQ052.jpg,"['#8c8f91', '#040504', '#e2dfdf', '#076c43', '#515a56']",0.095,0.662
+326,Barren Lives,1963,Nelson Pereira dos Santos,1960s,https://image.tmdb.org/t/p/w500/bBb4GiCZul2W6hhV8sbbnBnlhuE.jpg,"['#c49b71', '#29211c', '#df4534', '#906d46', '#e2bf9c']",0.402,0.584
+327,Central Station,1998,Walter Salles,1990s,https://image.tmdb.org/t/p/w500/zJvp7XjQ2LhPbDVYhFXyucs40vR.jpg,"['#d49a58', '#170c0c', '#8f6942', '#e5c697', '#633f22']",0.544,0.672
+328,Pixote,1980,Héctor Babenco,1980s,https://image.tmdb.org/t/p/w500/zaBtclnYKv2JkgRDQ7OiFtWHm4e.jpg,"['#cb1c16', '#050202', '#e4c9a4', '#5e2216', '#d5832e']",0.331,0.184
+329,Macunaíma,1969,Joaquim Pedro de Andrade,1960s,https://image.tmdb.org/t/p/w500/x04KJLU1alGon5xELPE5UpkwABz.jpg,"['#897d44', '#98b4c0', '#f2b44b', '#3e2a2f', '#f5f6e5']",0.46,0.689
+330,Carandiru,2003,Héctor Babenco,2000s,https://image.tmdb.org/t/p/w500/bkq8RsbCb7ugW0ZmsD8SYEvQWSp.jpg,"['#e9ddcb', '#ab6736', '#27150e', '#683e27', '#ce884d']",0.606,0.588
+331,Nine Queens,2000,Fabián Bielinsky,2000s,https://image.tmdb.org/t/p/w500/u2L4Foderu7SCPci5c3jsUfEJPP.jpg,"['#262626', '#aaaf99', '#737d6c', '#8f9785', '#b8bdad']",0.072,0.446
+332,The Secret in Their Eyes,2009,Juan José Campanella,2000s,https://image.tmdb.org/t/p/w500/dkeAwfZzwL3WvToydE3CXiY80E0.jpg,"['#997139', '#0d0c0c', '#e9dfc1', '#e7b331', '#5a4526']",0.413,0.364
+333,Wild Tales,2014,Damián Szifron,2010s,https://image.tmdb.org/t/p/w500/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg,"['#605c56', '#edeced', '#cd272e', '#060b12', '#b6a296']",0.407,0.557
+334,Holy Mountain,1973,Alejandro Jodorowsky,1970s,https://image.tmdb.org/t/p/w500/oaOyrFD4ZyZZwjO8wc4b12XHcgZ.jpg,"['#a52432', '#c57152', '#5d191d', '#77572c', '#ebcab7']",0.693,0.59
+335,El Topo,1970,Alejandro Jodorowsky,1970s,https://image.tmdb.org/t/p/w500/fKoNBTATc94rUYLq8VyypS24LUw.jpg,"['#4a542a', '#a79e58', '#212216', '#efdec9', '#757d3e']",0.461,0.473
+336,Santa Sangre,1989,Alejandro Jodorowsky,1980s,https://image.tmdb.org/t/p/w500/6VTra0NR4ygRnq3bD922I4rU0Mq.jpg,"['#f6f0ee', '#862418', '#1e1c1c', '#972a1f', '#9e8581']",0.72,0.541
+337,Amores Perros,2000,Alejandro González Iñárritu,2000s,https://image.tmdb.org/t/p/w500/1lX74fPZsBoOyyE5fWL5xT7k9sV.jpg,"['#f20303', '#faf9f7', '#191411', '#b47f66', '#7dc4c8']",0.384,0.753
+338,Y Tu Mamá También,2001,Alfonso Cuarón,2000s,https://image.tmdb.org/t/p/w500/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg,"['#151509', '#d7b24a', '#6ebc46', '#d8efce', '#b43f0e']",0.605,0.607
+339,Pan's Labyrinth,2006,Guillermo del Toro,2000s,https://image.tmdb.org/t/p/w500/z7xXihu5wHuSMWymq5VAulPVuvg.jpg,"['#375a5e', '#050a0c', '#c4d6ce', '#709598', '#182f32']",0.508,0.252
+340,The Exterminating Angel,1962,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/AkXQlIJIfoE6f8kczpKvDr9l1MQ.jpg,"['#dce9f5', '#727279', '#ebb0b4', '#141618', '#a8a8b5']",0.151,0.883
+341,The Young and the Damned,1950,Luis Buñuel,1950s,https://image.tmdb.org/t/p/w500/cDCvmYoyqFg4CuSMtGMvCpfOIEw.jpg,"['#fbf9f8', '#4c4874', '#0e090f', '#daab83', '#a0130d']",0.278,0.757
+342,Viridiana,1961,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/mYPuSx5JwL8AdTwS1iQW4Un1cYP.jpg,"['#070707', '#8f858a', '#5d595b', '#c9adbc', '#302e2f']",0.066,0.126
+344,Nazarin,1959,Luis Buñuel,1950s,https://image.tmdb.org/t/p/w500/7W2hnPt4glMnaxJU33wAjKyf7lc.jpg,"['#f5e6b7', '#f7444e', '#481516', '#3382aa', '#9a4442']",0.536,0.765
+345,Canoa: A Shameful Memory,1976,Felipe Cazals,1970s,https://image.tmdb.org/t/p/w500/ag35bvtquwiDPsY4itNH895NguW.jpg,"['#ded1c1', '#221d1c', '#a4847b', '#523c34', '#944931']",0.26,0.539
+346,Macario,1960,Roberto Gavaldón,1960s,https://image.tmdb.org/t/p/w500/fKRzGm3BiuOv3MuolazFOEgB8EX.jpg,"['#d89660', '#140906', '#f8c488', '#8b5938', '#f25611']",0.54,0.764
+347,The Pearl,1947,Emilio Fernández,1940s,https://image.tmdb.org/t/p/w500/yWnAJPPrsyxZY7mQY0SVyAb90na.jpg,"['#a47e79', '#fefdf5', '#e43f35', '#6b4745', '#d0b7b0']",0.134,0.908
+348,Enamorada,1946,Emilio Fernández,1940s,https://image.tmdb.org/t/p/w500/lHKRBzPNgu0XgGiBg2U5ltSE438.jpg,"['#e09065', '#151111', '#60a5b9', '#f3efef', '#874735']",0.31,0.717
+349,Black Girl,1966,Ousmane Sembène,1960s,https://image.tmdb.org/t/p/w500/hYYAk9I9KkscSr8DC30KyDjzsVu.jpg,"['#a3a4a7', '#3c3d40', '#d2d3d5', '#545559', '#8d8e92']",0.031,0.592
+350,Xala,1975,Ousmane Sembène,1970s,https://image.tmdb.org/t/p/w500/4bx6Wceii1OZf0e3qp4EurUFoK7.jpg,"['#d7c4b2', '#222235', '#ec6849', '#604638', '#8b9390']",0.457,0.564
+351,Moolaadé,2004,Ousmane Sembène,2000s,https://image.tmdb.org/t/p/w500/9S7lWdLExHw6LP3Vq7smiyGY5MR.jpg,"['#050404', '#c3c8bf', '#c04240', '#ecf3ee', '#59433f']",0.162,0.32
+352,Touki Bouki,1973,Djibril Diop Mambéty,1970s,https://image.tmdb.org/t/p/w500/kcBYKHyg9GcQqa6DWq0AuQDhtPI.jpg,"['#bbc6cd', '#2d1312', '#884c41', '#a08f84', '#e9e5dc']",0.266,0.665
+354,Yaaba,1989,Idrissa Ouedraogo,1980s,https://image.tmdb.org/t/p/w500/bHlS2wki98dzghfAScIw73POXmm.jpg,"['#342826', '#b2732e', '#f0eadd', '#81372e', '#b0a389']",0.622,0.639
+355,Tilaï,1990,Idrissa Ouedraogo,1990s,https://image.tmdb.org/t/p/w500/zj2UAI0eWxhtqX7K4HatWZmM3tH.jpg,"['#2785b7', '#e4ebe5', '#271e19', '#e9c47e', '#62a4d0']",0.573,0.757
+356,Brightness,1987,Souleymane Cissé,1980s,https://image.tmdb.org/t/p/w500/pNpn1txFx61bpWIusuRNVvF9kMm.jpg,"['#555555', '#fafafa', '#1f1f1f', '#868686', '#d6d6d6']",0.0,0.696
+357,Silences of the Palace,1994,Moufida Tlatli,1990s,https://image.tmdb.org/t/p/w500/c8QQRaI3k3LNUqYKmlKldhLpgYK.jpg,"['#43632e', '#e7eddf', '#141b10', '#a0b78f', '#6e944b']",0.386,0.545
+358,Cairo Station,1958,Youssef Chahine,1950s,https://image.tmdb.org/t/p/w500/zm8ET6PSfPT6pozgvjR7htaZFjy.jpg,"['#585855', '#050504', '#e2e3e0', '#2a2a28', '#9a9b97']",0.107,0.152
+359,The Land,1969,Youssef Chahine,1960s,https://image.tmdb.org/t/p/w500/uKQDbexttNZFMwd8nyJnYimzYSt.jpg,"['#d6dad7', '#b18a2b', '#3d9fb3', '#c1ad8f', '#3b3b21']",0.349,0.735
+360,The Mummy,1969,Shadi Abdel Salam,1960s,https://image.tmdb.org/t/p/w500/nbQluzbvil4ExoXiFua4DuNPvEX.jpg,"['#4f4525', '#ece0a6', '#ceaf55', '#89763f', '#212416']",0.48,0.396
+361,The Battle of Algiers,1966,Gillo Pontecorvo,1960s,https://image.tmdb.org/t/p/w500/2p3AFtOHFvP6OeVMqlnL1zLKOqL.jpg,"['#fcfcfc', '#68696a', '#c43135', '#b6acad', '#222324']",0.119,0.792
+362,Lion of the Desert,1981,Moustapha Akkad,1980s,https://image.tmdb.org/t/p/w500/xm7CKN5mo09RNAcL1IP1xmJ5avT.jpg,"['#1a1c17', '#b7bdb7', '#8f8c71', '#555346', '#e9eff2']",0.221,0.39
+363,The Message,1976,Moustapha Akkad,1970s,https://image.tmdb.org/t/p/w500/qVCBMg4ZuLPnWhIWJHD9IP4nIuY.jpg,"['#fbfcfa', '#050913', '#2d5770', '#c4b372', '#77a6bd']",0.217,0.761
+364,Close-Up,1990,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/m9HG2N9ZKCmNN9qOHJTNyy18wn3.jpg,"['#faf8e5', '#5a5842', '#81816b', '#27271d', '#b4b29b']",0.278,0.526
+365,Taste of Cherry,1997,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/vgPwjgbSdbYWrS1ty8TIZtmi6Tn.jpg,"['#ad6e29', '#ca882b', '#945824', '#d6932b', '#be7b2b']",0.779,0.759
+366,The Wind Will Carry Us,1999,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/tzrqZungDYA3Djp61NWUm7DtxNI.jpg,"['#a37560', '#d8a35f', '#eec787', '#ca9043', '#774741']",0.538,0.783
+367,Where Is the Friend's House?,1987,Abbas Kiarostami,1980s,https://image.tmdb.org/t/p/w500/lrrtMVv2X8PNO7UA0Ce0gTtfuC8.jpg,"['#a7907d', '#c9c9c9', '#3f2e2f', '#f6f6f6', '#886755']",0.174,0.674
+368,Through the Olive Trees,1994,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/6YTFB34QqK06OBm5GDOsnROsNUo.jpg,"['#88ba74', '#325b37', '#afd994', '#030604', '#5d9054']",0.369,0.6
+369,"Life, and Nothing More...",1992,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/100CuZjqxtcbDvZ5qPsoi1VEU5n.jpg,"['#898553', '#1d1c11', '#4e5332', '#bec7ca', '#5f8ca3']",0.453,0.467
+370,Certified Copy,2010,Abbas Kiarostami,2010s,https://image.tmdb.org/t/p/w500/soBvtCR33Gv1j6gXwXOIc3JTlNc.jpg,"['#7c7f81', '#0d0b0b', '#cfc3b7', '#5d473d', '#ae9888']",0.144,0.52
+371,The Traveler,1974,Abbas Kiarostami,1970s,https://image.tmdb.org/t/p/w500/mlgOylIhGyEyLq4GVKm38fejK7I.jpg,"['#c17335', '#040000', '#d9b07d', '#783c1c', '#351309']",0.483,0.231
+373,About Elly,2009,Asghar Farhadi,2000s,https://image.tmdb.org/t/p/w500/ctLrMQrg3kss2JO7OIr7RVdN5an.jpg,"['#21232c', '#a3aea2', '#cdd4d1', '#5c5c62', '#73848c']",0.221,0.542
+374,The Salesman,2016,Asghar Farhadi,2010s,https://image.tmdb.org/t/p/w500/x4PIuYU5ZMMXiTrheNR8vCTYPBf.jpg,"['#f7f7f7', '#997b77', '#bda7a0', '#4f4d4c', '#d6cfc9']",0.094,0.842
+375,The White Balloon,1995,Jafar Panahi,1990s,https://image.tmdb.org/t/p/w500/bamJR4MwtQDMdWkjVAPojfwOjY4.jpg,"['#2287cf', '#c73833', '#452828', '#eedec5', '#cb7449']",0.712,0.735
+376,Circle,2000,Jafar Panahi,2000s,https://image.tmdb.org/t/p/w500/dUsPp5vacr3zZqsiquu5TTaApDr.jpg,"['#070908', '#ddcfb4', '#61746f', '#323628', '#c06125']",0.23,0.147
+377,Crimson Gold,2003,Jafar Panahi,2000s,https://image.tmdb.org/t/p/w500/o8MFZIqtcCyo2J1cCnpVfGa6i66.jpg,"['#a45b2a', '#e2ba41', '#211d13', '#c18536', '#902722']",0.721,0.742
+378,Offside,2006,Jafar Panahi,2000s,https://image.tmdb.org/t/p/w500/pV8fBMaavJ1AS2t0cluf2Xs3ZJm.jpg,"['#5f5d47', '#c6cfcf', '#969689', '#3b3a2f', '#76755d']",0.167,0.535
+379,Taxi,2015,Jafar Panahi,2010s,https://image.tmdb.org/t/p/w500/4MDXQBvUPbfdsxRleSn6105Stf9.jpg,"['#e6dbd8', '#333043', '#6f4e55', '#bf978d', '#07264a']",0.472,0.511
+381,The House Is Black,1963,Forough Farrokhzad,1960s,https://image.tmdb.org/t/p/w500/wPiSeBkcIRL0r3XQ0FeNhh19mW0.jpg,"['#999e98', '#373b36', '#b4b9b3', '#626661', '#181d17']",0.063,0.542
+382,The Cow,1969,Dariush Mehrjui,1960s,https://image.tmdb.org/t/p/w500/9MVUDF3o1ihrWSgGSvkF7IPesF9.jpg,"['#524444', '#fdfdfd', '#050809', '#db1617', '#b09e9e']",0.252,0.548
+383,The Cyclist,1987,Mohsen Makhmalbaf,1980s,https://image.tmdb.org/t/p/w500/ff4fuQLwwwD3oMwupDCqYVxxhaI.jpg,"['#8689c6', '#251620', '#c06a43', '#dcba51', '#5d475e']",0.415,0.635
+384,Time for Drunken Horses,2000,Bahman Ghobadi,2000s,https://image.tmdb.org/t/p/w500/hQv7sCP0FddDwVo243Fpf32u4uR.jpg,"['#fafaf9', '#788cbd', '#363c35', '#c2beb5', '#7c725a']",0.127,0.796
+386,Pather Panchali,1955,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/frZj5djlU9hFEjMcL21RJZVuG5O.jpg,"['#181719', '#848486', '#c9cacd', '#ecb943', '#525255']",0.104,0.4
+387,Aparajito,1956,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg,"['#5f5f61', '#161516', '#98999d', '#edb83c', '#3b3c3f']",0.117,0.297
+389,The Music Room,1958,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/1coINFn9GDeFr09QtkzjgTUbev5.jpg,"['#d6684a', '#dcbbb1', '#84aaa5', '#514c4b', '#a3887f']",0.384,0.813
+390,Charulata,1964,Satyajit Ray,1960s,https://image.tmdb.org/t/p/w500/4kznHLoJGN3OBZunQvZwy26it8z.jpg,"['#fcf2e9', '#773d4d', '#302b2a', '#967e81', '#cdbbbb']",0.086,0.942
+391,The Big City,1963,Satyajit Ray,1960s,https://image.tmdb.org/t/p/w500/oBsnMMFoELfqQ445Uvr2oWxm6mT.jpg,"['#ecd9c5', '#7d503e', '#a77f60', '#cba887', '#4e251f']",0.432,0.613
+394,Pratidwandi,1970,Satyajit Ray,1970s,https://image.tmdb.org/t/p/w500/oUGlRTP0DaidYWoE8IfoN9WO1eH.jpg,"['#e32319', '#534d4e', '#969091', '#dad9d9', '#221e1f']",0.281,0.499
+396,The Middleman,1976,Satyajit Ray,1970s,https://image.tmdb.org/t/p/w500/6dOHOKvGzL1raSjWPLrnzllweqp.jpg,"['#282829', '#fefefe', '#a7a7a7', '#666667', '#dbdbdb']",0.001,0.82
+397,Agantuk,1991,Satyajit Ray,1990s,https://image.tmdb.org/t/p/w500/uNYlRzs8PBGCvJO5O9NO3Hx7L3x.jpg,"['#fee98c', '#b53d25', '#5a261f', '#dda961', '#e17420']",0.535,0.913
+398,Meghe Dhaka Tara,1960,Ritwik Ghatak,1960s,https://image.tmdb.org/t/p/w500/uIlt1x2eBMzuQHwyU54CNPTSK6A.jpg,"['#11141c', '#abaaba', '#eaeaee', '#3f3d4f', '#7d7687']",0.223,0.5
+399,Komal Gandhar,1961,Ritwik Ghatak,1960s,https://image.tmdb.org/t/p/w500/faCVunfD5e6nP8981PwBmP46Tn.jpg,"['#194f7a', '#a58872', '#271c16', '#735544', '#d1b497']",0.459,0.509
+400,Subarnarekha,1965,Ritwik Ghatak,1960s,https://image.tmdb.org/t/p/w500/3le6UjPH0E8ZNgdBwPysDSag5jE.jpg,"['#969696', '#c9c9c9', '#0e0e0e', '#595959', '#f9f9f9']",0.0,0.678
+401,Red Beard,1965,Akira Kurosawa,1960s,https://image.tmdb.org/t/p/w500/iYNH3Re0JSypoYaWvZtERUnNaJL.jpg,"['#2c2221', '#ae9b92', '#57423d', '#826f66', '#cabdb6']",0.185,0.47
+402,Sansho the Bailiff,1954,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/cOBsWxFtEoqXIPx4JZP5E7g1WEo.jpg,"['#161716', '#b4bcaf', '#717570', '#d3d6d1', '#454945']",0.059,0.621
+403,Ugetsu,1953,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/r8RiuKTIYIJBjczBVsfeP5C00CJ.jpg,"['#7f7f7f', '#090909', '#ababab', '#5f5f5f', '#353535']",0.0,0.347
+404,The Life of Oharu,1952,Kenji Mizoguchi,1950s,https://image.tmdb.org/t/p/w500/8sIZjJdLrXPxrSERSLese1gUIwt.jpg,"['#000000', '#666573', '#efeff0', '#92919f', '#302f39']",0.045,0.088
+405,The Story of the Last Chrysanthemums,1939,Kenji Mizoguchi,1930s,https://image.tmdb.org/t/p/w500/m43EBVmYBiNC2RtcMUAag4IWsZS.jpg,"['#2c2c2a', '#848483', '#535351', '#0d0d0d', '#b0b0b0']",0.022,0.187
+406,Sound of the Mountain,1954,Mikio Naruse,1950s,https://image.tmdb.org/t/p/w500/mzdKn2Eo5rZCV3fzBjVdxAI0KM8.jpg,"['#181818', '#e3e3e3', '#616161', '#989898', '#383838']",0.0,0.264
+407,Floating Clouds,1955,Mikio Naruse,1950s,https://image.tmdb.org/t/p/w500/6nMSSTPvNG9vfyHqIXafWg6RHgU.jpg,"['#3c3d3d', '#909fa3', '#1e1f1f', '#656768', '#c9c9c9']",0.023,0.302
+409,Yearning,1964,Mikio Naruse,1960s,https://image.tmdb.org/t/p/w500/eiyrGxTMVqRrk6axCvVUMYFmqyK.jpg,"['#f7f8f8', '#959698', '#1f2022', '#c5c5c7', '#646466']",0.026,0.658
+410,Pitfall,1962,Hiroshi Teshigahara,1960s,https://image.tmdb.org/t/p/w500/KIRFXDuELVg86zDqDH0ESd9QoV.jpg,"['#fdfdfd', '#313131', '#6f6f6f', '#4b4b4b', '#ababab']",0.0,0.5
+411,The Face of Another,1966,Hiroshi Teshigahara,1960s,https://image.tmdb.org/t/p/w500/eUnFdf1Mf1b8AD3ChMPOCUfTBDQ.jpg,"['#fbfcfc', '#565656', '#252525', '#bdbebe', '#898989']",0.0,0.604
+412,Antonio Das Mortes,1969,Glauber Rocha,1960s,https://image.tmdb.org/t/p/w500/fOoqqn5A2XoPLblvAPpujRonzZm.jpg,"['#e0a829', '#0f1c1f', '#e8eae7', '#c92e17', '#693121']",0.645,0.43
+413,"Black God, White Devil",1964,Glauber Rocha,1960s,https://image.tmdb.org/t/p/w500/keNDV8nbgVLiCUyzObisEDxdAI4.jpg,"['#d5242d', '#361616', '#eceae7', '#f2d62c', '#6b6768']",0.712,0.733
+414,Entranced Earth,1967,Glauber Rocha,1960s,https://image.tmdb.org/t/p/w500/kuBU2eGzZyCBYxChYBUGbyTQ052.jpg,"['#8c8f91', '#040504', '#e2dfdf', '#076c43', '#515a56']",0.095,0.662
+415,Barren Lives,1963,Nelson Pereira dos Santos,1960s,https://image.tmdb.org/t/p/w500/bBb4GiCZul2W6hhV8sbbnBnlhuE.jpg,"['#c49b71', '#29211c', '#df4534', '#906d46', '#e2bf9c']",0.402,0.584
+416,Central Station,1998,Walter Salles,1990s,https://image.tmdb.org/t/p/w500/zJvp7XjQ2LhPbDVYhFXyucs40vR.jpg,"['#d49a58', '#170c0c', '#8f6942', '#e5c697', '#633f22']",0.544,0.672
+417,Pixote,1980,Héctor Babenco,1980s,https://image.tmdb.org/t/p/w500/zaBtclnYKv2JkgRDQ7OiFtWHm4e.jpg,"['#cb1c16', '#050202', '#e4c9a4', '#5e2216', '#d5832e']",0.331,0.184
+418,Macunaíma,1969,Joaquim Pedro de Andrade,1960s,https://image.tmdb.org/t/p/w500/x04KJLU1alGon5xELPE5UpkwABz.jpg,"['#897d44', '#98b4c0', '#f2b44b', '#3e2a2f', '#f5f6e5']",0.46,0.689
+419,Carandiru,2003,Héctor Babenco,2000s,https://image.tmdb.org/t/p/w500/bkq8RsbCb7ugW0ZmsD8SYEvQWSp.jpg,"['#e9ddcb', '#ab6736', '#27150e', '#683e27', '#ce884d']",0.606,0.588
+421,The Secret in Their Eyes,2009,Juan José Campanella,2000s,https://image.tmdb.org/t/p/w500/dkeAwfZzwL3WvToydE3CXiY80E0.jpg,"['#997139', '#0d0c0c', '#e9dfc1', '#e7b331', '#5a4526']",0.413,0.364
+422,Wild Tales,2014,Damián Szifron,2010s,https://image.tmdb.org/t/p/w500/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg,"['#605c56', '#edeced', '#cd272e', '#060b12', '#b6a296']",0.407,0.557
+423,Holy Mountain,1973,Alejandro Jodorowsky,1970s,https://image.tmdb.org/t/p/w500/oaOyrFD4ZyZZwjO8wc4b12XHcgZ.jpg,"['#a52432', '#c57152', '#5d191d', '#77572c', '#ebcab7']",0.693,0.59
+424,El Topo,1970,Alejandro Jodorowsky,1970s,https://image.tmdb.org/t/p/w500/fKoNBTATc94rUYLq8VyypS24LUw.jpg,"['#4a542a', '#a79e58', '#212216', '#efdec9', '#757d3e']",0.461,0.473
+425,Santa Sangre,1989,Alejandro Jodorowsky,1980s,https://image.tmdb.org/t/p/w500/6VTra0NR4ygRnq3bD922I4rU0Mq.jpg,"['#f6f0ee', '#862418', '#1e1c1c', '#972a1f', '#9e8581']",0.72,0.541
+426,Amores Perros,2000,Alejandro González Iñárritu,2000s,https://image.tmdb.org/t/p/w500/1lX74fPZsBoOyyE5fWL5xT7k9sV.jpg,"['#f20303', '#faf9f7', '#191411', '#b47f66', '#7dc4c8']",0.384,0.753
+427,Y Tu Mamá También,2001,Alfonso Cuarón,2000s,https://image.tmdb.org/t/p/w500/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg,"['#151509', '#d7b24a', '#6ebc46', '#d8efce', '#b43f0e']",0.605,0.607
+428,Pan's Labyrinth,2006,Guillermo del Toro,2000s,https://image.tmdb.org/t/p/w500/z7xXihu5wHuSMWymq5VAulPVuvg.jpg,"['#375a5e', '#050a0c', '#c4d6ce', '#709598', '#182f32']",0.508,0.252
+429,The Exterminating Angel,1962,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/qqZXHvBFxUpo8Pfbyvgh4SYMiWm.jpg,"['#fce34d', '#2d2b34', '#c6c7cf', '#f89518', '#7e7767']",0.554,0.77
+431,Viridiana,1961,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/mYPuSx5JwL8AdTwS1iQW4Un1cYP.jpg,"['#070707', '#8f858a', '#5d595b', '#c9adbc', '#302e2f']",0.066,0.126
+432,Simon of the Desert,1965,Luis Buñuel,1960s,https://image.tmdb.org/t/p/w500/ysTa1FtL9DvQ90F6VGVoiOdp5NM.jpg,"['#707674', '#b7b9b9', '#171d1c', '#8d9190', '#e8e9e9']",0.09,0.461
+433,Nazarin,1959,Luis Buñuel,1950s,https://image.tmdb.org/t/p/w500/7W2hnPt4glMnaxJU33wAjKyf7lc.jpg,"['#f5e6b7', '#f7444e', '#481516', '#3382aa', '#9a4442']",0.536,0.765
+434,Canoa: A Shameful Memory,1976,Felipe Cazals,1970s,https://image.tmdb.org/t/p/w500/ag35bvtquwiDPsY4itNH895NguW.jpg,"['#ded1c1', '#221d1c', '#a4847b', '#523c34', '#944931']",0.26,0.539
+436,The Pearl,1947,Emilio Fernández,1940s,https://image.tmdb.org/t/p/w500/yWnAJPPrsyxZY7mQY0SVyAb90na.jpg,"['#a47e79', '#fefdf5', '#e43f35', '#6b4745', '#d0b7b0']",0.134,0.908
+437,Enamorada,1946,Emilio Fernández,1940s,https://image.tmdb.org/t/p/w500/lHKRBzPNgu0XgGiBg2U5ltSE438.jpg,"['#e09065', '#151111', '#60a5b9', '#f3efef', '#874735']",0.31,0.717
+438,Black Girl,1966,Ousmane Sembène,1960s,https://image.tmdb.org/t/p/w500/f4yXrwpqH1SeAg9bfmCyDWTuajH.jpg,"['#e7e7e7', '#060606', '#737373', '#343434', '#b7b7b7']",0.0,0.541
+439,Xala,1975,Ousmane Sembène,1970s,https://image.tmdb.org/t/p/w500/4bx6Wceii1OZf0e3qp4EurUFoK7.jpg,"['#d7c4b2', '#222235', '#ec6849', '#604638', '#8b9390']",0.457,0.564
+440,Moolaadé,2004,Ousmane Sembène,2000s,https://image.tmdb.org/t/p/w500/9S7lWdLExHw6LP3Vq7smiyGY5MR.jpg,"['#050404', '#c3c8bf', '#c04240', '#ecf3ee', '#59433f']",0.162,0.32
+441,Touki Bouki,1973,Djibril Diop Mambéty,1970s,https://image.tmdb.org/t/p/w500/kcBYKHyg9GcQqa6DWq0AuQDhtPI.jpg,"['#bbc6cd', '#2d1312', '#884c41', '#a08f84', '#e9e5dc']",0.266,0.665
+442,Hyenas,1992,Djibril Diop Mambéty,1990s,https://image.tmdb.org/t/p/w500/or2P5W4SHTOYS40F2LifY8wm1e4.jpg,"['#cdd2b1', '#372612', '#d1a65d', '#885b2e', '#f8c512']",0.403,0.664
+443,Yaaba,1989,Idrissa Ouedraogo,1980s,https://image.tmdb.org/t/p/w500/bHlS2wki98dzghfAScIw73POXmm.jpg,"['#342826', '#b2732e', '#f0eadd', '#81372e', '#b0a389']",0.622,0.639
+444,Tilaï,1990,Idrissa Ouedraogo,1990s,https://image.tmdb.org/t/p/w500/zj2UAI0eWxhtqX7K4HatWZmM3tH.jpg,"['#2785b7', '#e4ebe5', '#271e19', '#e9c47e', '#62a4d0']",0.573,0.757
+446,Silences of the Palace,1994,Moufida Tlatli,1990s,https://image.tmdb.org/t/p/w500/c8QQRaI3k3LNUqYKmlKldhLpgYK.jpg,"['#43632e', '#e7eddf', '#141b10', '#a0b78f', '#6e944b']",0.386,0.545
+447,Cairo Station,1958,Youssef Chahine,1950s,https://image.tmdb.org/t/p/w500/zm8ET6PSfPT6pozgvjR7htaZFjy.jpg,"['#585855', '#050504', '#e2e3e0', '#2a2a28', '#9a9b97']",0.107,0.152
+448,The Land,1969,Youssef Chahine,1960s,https://image.tmdb.org/t/p/w500/mUUeHl94lG0Q0lJefjLUqwiU9Gj.jpg,"['#9bb779', '#41312a', '#c5dfa5', '#e6f2e9', '#836e34']",0.343,0.621
+449,The Mummy,1969,Shadi Abdel Salam,1960s,https://image.tmdb.org/t/p/w500/nbQluzbvil4ExoXiFua4DuNPvEX.jpg,"['#4f4525', '#ece0a6', '#ceaf55', '#89763f', '#212416']",0.48,0.396
+451,Lion of the Desert,1981,Moustapha Akkad,1980s,https://image.tmdb.org/t/p/w500/xm7CKN5mo09RNAcL1IP1xmJ5avT.jpg,"['#1a1c17', '#b7bdb7', '#8f8c71', '#555346', '#e9eff2']",0.221,0.39
+452,The Message,1976,Moustapha Akkad,1970s,https://image.tmdb.org/t/p/w500/qVCBMg4ZuLPnWhIWJHD9IP4nIuY.jpg,"['#fbfcfa', '#050913', '#2d5770', '#c4b372', '#77a6bd']",0.217,0.761
+453,Close-Up,1990,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/76Wud5jsFJDMpBoRVzwluMZeaa.jpg,"['#a397c7', '#804578', '#ebdce6', '#2c2052', '#50598f']",0.373,0.638
+454,Taste of Cherry,1997,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/vgPwjgbSdbYWrS1ty8TIZtmi6Tn.jpg,"['#ad6e29', '#ca882b', '#945824', '#d6932b', '#be7b2b']",0.779,0.759
+455,The Wind Will Carry Us,1999,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/tzrqZungDYA3Djp61NWUm7DtxNI.jpg,"['#a37560', '#d8a35f', '#eec787', '#ca9043', '#774741']",0.538,0.783
+456,Where Is the Friend's House?,1987,Abbas Kiarostami,1980s,https://image.tmdb.org/t/p/w500/lrrtMVv2X8PNO7UA0Ce0gTtfuC8.jpg,"['#a7907d', '#c9c9c9', '#3f2e2f', '#f6f6f6', '#886755']",0.174,0.674
+458,"Life, and Nothing More...",1992,Abbas Kiarostami,1990s,https://image.tmdb.org/t/p/w500/100CuZjqxtcbDvZ5qPsoi1VEU5n.jpg,"['#898553', '#1d1c11', '#4e5332', '#bec7ca', '#5f8ca3']",0.453,0.467
+459,Certified Copy,2010,Abbas Kiarostami,2010s,https://image.tmdb.org/t/p/w500/soBvtCR33Gv1j6gXwXOIc3JTlNc.jpg,"['#7c7f81', '#0d0b0b', '#cfc3b7', '#5d473d', '#ae9888']",0.144,0.52
+460,The Traveler,1974,Abbas Kiarostami,1970s,https://image.tmdb.org/t/p/w500/l90dkEYuJIx7443zzmtVNsFlf0M.jpg,"['#e0dfde', '#504c52', '#73737f', '#282428', '#a5a3a9']",0.065,0.564
+461,A Separation,2011,Asghar Farhadi,2010s,https://image.tmdb.org/t/p/w500/xQadpnoLokxzN3hRpCPbBGpxsiz.jpg,"['#9f7760', '#301e16', '#dc9e84', '#694639', '#f4ebe6']",0.456,0.471
+462,About Elly,2009,Asghar Farhadi,2000s,https://image.tmdb.org/t/p/w500/ctLrMQrg3kss2JO7OIr7RVdN5an.jpg,"['#21232c', '#a3aea2', '#cdd4d1', '#5c5c62', '#73848c']",0.221,0.542
+463,The Salesman,2016,Asghar Farhadi,2010s,https://image.tmdb.org/t/p/w500/x4PIuYU5ZMMXiTrheNR8vCTYPBf.jpg,"['#f7f7f7', '#997b77', '#bda7a0', '#4f4d4c', '#d6cfc9']",0.094,0.842
+465,Circle,2000,Jafar Panahi,2000s,https://image.tmdb.org/t/p/w500/hbIL53MdZFJXsgxXaSOVuApWTs8.jpg,"['#020607', '#c2100b', '#5d151a', '#b05365', '#1f0e0f']",0.674,0.054
+466,Crimson Gold,2003,Jafar Panahi,2000s,https://image.tmdb.org/t/p/w500/o8MFZIqtcCyo2J1cCnpVfGa6i66.jpg,"['#a45b2a', '#e2ba41', '#211d13', '#c18536', '#902722']",0.721,0.742
+467,Offside,2006,Jafar Panahi,2000s,https://image.tmdb.org/t/p/w500/tLS7dbm8Rx8gvOw0k1ty7kgwQLQ.jpg,"['#2a4742', '#f8f9f8', '#65a56b', '#3c8950', '#9fa9a6']",0.436,0.629
+469,No Bears,2022,Jafar Panahi,2020s,https://image.tmdb.org/t/p/w500/e2yKKrBYhZbwO1kEc1Meq2uaGso.jpg,"['#01569c', '#c2b07a', '#2f2120', '#687b92', '#935f39']",0.78,0.563
+470,The House Is Black,1963,Forough Farrokhzad,1960s,https://image.tmdb.org/t/p/w500/wPiSeBkcIRL0r3XQ0FeNhh19mW0.jpg,"['#999e98', '#373b36', '#b4b9b3', '#626661', '#181d17']",0.063,0.542
+471,The Cow,1969,Dariush Mehrjui,1960s,https://image.tmdb.org/t/p/w500/9MVUDF3o1ihrWSgGSvkF7IPesF9.jpg,"['#524444', '#fdfdfd', '#050809', '#db1617', '#b09e9e']",0.252,0.548
+472,The Cyclist,1987,Mohsen Makhmalbaf,1980s,https://image.tmdb.org/t/p/w500/ff4fuQLwwwD3oMwupDCqYVxxhaI.jpg,"['#8689c6', '#251620', '#c06a43', '#dcba51', '#5d475e']",0.415,0.635
+473,Time for Drunken Horses,2000,Bahman Ghobadi,2000s,https://image.tmdb.org/t/p/w500/hQv7sCP0FddDwVo243Fpf32u4uR.jpg,"['#fafaf9', '#788cbd', '#363c35', '#c2beb5', '#7c725a']",0.127,0.796
+474,Turtles Can Fly,2004,Bahman Ghobadi,2000s,https://image.tmdb.org/t/p/w500/mnJ462tp8uy2PyF1DlFjzdeQuyf.jpg,"['#08a5e2', '#7f646b', '#efe956', '#141114', '#bfc6c3']",0.726,0.777
+475,Pather Panchali,1955,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/frZj5djlU9hFEjMcL21RJZVuG5O.jpg,"['#181719', '#848486', '#c9cacd', '#ecb943', '#525255']",0.104,0.4
+476,Aparajito,1956,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg,"['#5f5f61', '#161516', '#98999d', '#edb83c', '#3b3c3f']",0.117,0.297
+477,Apur Sansar,1959,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg,"['#777779', '#1c1b1d', '#9d9ea1', '#eab845', '#38383b']",0.099,0.423
+478,The Music Room,1958,Satyajit Ray,1950s,https://image.tmdb.org/t/p/w500/1coINFn9GDeFr09QtkzjgTUbev5.jpg,"['#d6684a', '#dcbbb1', '#84aaa5', '#514c4b', '#a3887f']",0.384,0.813
+480,The Big City,1963,Satyajit Ray,1960s,https://image.tmdb.org/t/p/w500/oBsnMMFoELfqQ445Uvr2oWxm6mT.jpg,"['#ecd9c5', '#7d503e', '#a77f60', '#cba887', '#4e251f']",0.432,0.613
+481,Devi,1960,Satyajit Ray,1960s,https://image.tmdb.org/t/p/w500/1HYsiVAHYIE8ln6EdZFO7QHKMLb.jpg,"['#f1ded6', '#f5e198', '#41352a', '#83c8d1', '#c58b84']",0.297,0.885
+482,Days and Nights in the Forest,1970,Satyajit Ray,1970s,https://image.tmdb.org/t/p/w500/lkaPfN95q8aaO8c0jUR6ytUhcwd.jpg,"['#444444', '#fcfcfc', '#070707', '#cccccc', '#888888']",0.0,0.67
+483,Pratidwandi,1970,Satyajit Ray,1970s,https://image.tmdb.org/t/p/w500/oUGlRTP0DaidYWoE8IfoN9WO1eH.jpg,"['#e32319', '#534d4e', '#969091', '#dad9d9', '#221e1f']",0.281,0.499
+484,Company Limited,1971,Satyajit Ray,1970s,https://image.tmdb.org/t/p/w500/yNqM9ullGvDACmGdaRs5tfd4fgJ.jpg,"['#131112', '#d09e86', '#836a60', '#ecdcd2', '#483a35']",0.275,0.535
+485,The Middleman,1976,Satyajit Ray,1970s,https://image.tmdb.org/t/p/w500/gz8PHSYC0rS6yZ7pz0bq1BcykmU.jpg,"['#fdfdfd', '#2d2d24', '#a98359', '#f4d412', '#d6d0bd']",0.302,0.616
+486,Agantuk,1991,Satyajit Ray,1990s,https://image.tmdb.org/t/p/w500/uNYlRzs8PBGCvJO5O9NO3Hx7L3x.jpg,"['#fee98c', '#b53d25', '#5a261f', '#dda961', '#e17420']",0.535,0.913
+487,Meghe Dhaka Tara,1960,Ritwik Ghatak,1960s,https://image.tmdb.org/t/p/w500/1oftM3FelslyYenutcwd4u5lcLE.jpg,"['#cf1a21', '#cec7c9', '#150a0c', '#faf9f9', '#927376']",0.586,0.72
+488,Komal Gandhar,1961,Ritwik Ghatak,1960s,https://image.tmdb.org/t/p/w500/faCVunfD5e6nP8981PwBmP46Tn.jpg,"['#194f7a', '#a58872', '#271c16', '#735544', '#d1b497']",0.459,0.509
+489,Subarnarekha,1965,Ritwik Ghatak,1960s,https://image.tmdb.org/t/p/w500/3le6UjPH0E8ZNgdBwPysDSag5jE.jpg,"['#969696', '#c9c9c9', '#0e0e0e', '#595959', '#f9f9f9']",0.0,0.678
+491,Jukti Takko Aar Gappo,1974,Ritwik Ghatak,1970s,https://image.tmdb.org/t/p/w500/feOp4pjWUhwjLBZvNbfirLpn1SG.jpg,"['#111010', '#f5edea', '#645e5b', '#e64334', '#c0aca7']",0.12,0.646
+492,Elippathayam,1981,Adoor Gopalakrishnan,1980s,https://image.tmdb.org/t/p/w500/2f5QZHESCo6JEQSAFIrzFrEKNKU.jpg,"['#bebdb8', '#010101', '#74685c', '#a09991', '#3f3329']",0.124,0.307
+493,Mathilukal,1990,Adoor Gopalakrishnan,1990s,https://image.tmdb.org/t/p/w500/gPZDmGkzOvJSRaHK3LF8Fb7kPX.jpg,"['#040404', '#cecbc9', '#474748', '#eae8e7', '#949394']",0.091,0.483
+494,Vidheyan,1994,Adoor Gopalakrishnan,1990s,https://image.tmdb.org/t/p/w500/joWXgPgCi6y172IxcYaowO6zAIo.jpg,"['#b8b8b8', '#191919', '#b38e6e', '#5e5955', '#969595']",0.09,0.563
+495,Piravi,1989,Shaji N. Karun,1980s,https://image.tmdb.org/t/p/w500/bcmEvUdeuTXaXehqT7EFYola4aC.jpg,"['#8b8890', '#fdfdfd', '#0b0c28', '#c4c4c7', '#4b4c5d']",0.121,0.806
+496,Vanaprastham,1999,Shaji N. Karun,1990s,https://image.tmdb.org/t/p/w500/mj9PWZDB3fhyRfeckdAatYwnQ7P.jpg,"['#161922', '#d19f67', '#5e5052', '#e9dcc1', '#ac5237']",0.446,0.51
+497,Pyaasa,1957,Guru Dutt,1950s,https://image.tmdb.org/t/p/w500/lQu1gBTKIF4BGC0f3GZPEbQYzWq.jpg,"['#d9dde0', '#1c1d1e', '#95999c', '#616466', '#b9bcc0']",0.045,0.606
+498,Kaagaz Ke Phool,1959,Guru Dutt,1950s,https://image.tmdb.org/t/p/w500/aBdEEAKEuzcvk8IKsHfbz3KSitZ.jpg,"['#fefdfd', '#9e2d21', '#f28e77', '#ed5740', '#f8c8b7']",0.301,0.942
+499,Sahib Bibi Aur Ghulam,1962,Abrar Alvi,1960s,https://image.tmdb.org/t/p/w500/tUVjkGSe7ZRhFoWirqZOh00kNlz.jpg,"['#7a3932', '#cec0a2', '#34201b', '#ae7d6a', '#5d5748']",0.418,0.41
+500,Guide,1965,Vijay Anand,1960s,https://image.tmdb.org/t/p/w500/a31qY8UA4hsJdwFrollZ1iRzukC.jpg,"['#d9994e', '#9c573d', '#cbcab9', '#64362c', '#c27e49']",0.583,0.771
