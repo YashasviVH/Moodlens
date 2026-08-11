@@ -109,6 +109,27 @@ def get_recommendations(item, all_items, limit=5):
     recs.sort(key=lambda x: x[1])
     return [x[0] for x in recs[:limit]]
 
+# Helper to extract integer year from various formats
+def extract_year(val):
+    if val is None:
+        return None
+    if isinstance(val, (int, float)):
+        try:
+            return int(val)
+        except (ValueError, OverflowError):
+            return None
+    val_str = str(val).strip()
+    match = re.search(r'\b(18\d{2}|19\d{2}|20\d{2})\b', val_str)
+    if match:
+        try:
+            return int(match.group(1))
+        except ValueError:
+            pass
+    try:
+        return int(float(val_str))
+    except (ValueError, TypeError):
+        return None
+
 # Load and parse CSV datasets
 def load_data():
     global FILMS, TV_SHOWS
@@ -137,10 +158,12 @@ def load_data():
                     palette = re.findall(r'#[a-fA-F0-9]{6}', row['Palette'])
                 palette = [color for color in palette if re.match(r'^#[a-fA-F0-9]{6}$', color)]
                 
+                raw_year = row.get('Release Year', '')
                 FILMS.append({
                     'rank': int(row['Rank']),
                     'title': title,
-                    'year': row['Release Year'],
+                    'year': raw_year,
+                    'parsed_year': extract_year(raw_year),
                     'director': row.get('Director(s)', 'N/A'),
                     'decade': row.get('Decade', 'N/A'),
                     'poster_url': row['Poster_URL'],
@@ -172,11 +195,16 @@ def load_data():
                     palette = re.findall(r'#[a-fA-F0-9]{6}', row['Palette'])
                 palette = [color for color in palette if re.match(r'^#[a-fA-F0-9]{6}$', color)]
 
+                raw_start_year = row.get('Start Year', '')
+                raw_years_active = row.get('Years Active', '')
+                parsed_y = extract_year(raw_start_year) or extract_year(raw_years_active)
+
                 TV_SHOWS.append({
                     'rank': int(row['Rank']),
                     'title': title,
-                    'yearsActive': row['Years Active'],
-                    'year': row['Start Year'],
+                    'yearsActive': raw_years_active,
+                    'year': raw_start_year if raw_start_year else (str(parsed_y) if parsed_y else 'N/A'),
+                    'parsed_year': parsed_y,
                     'status': row.get('Status', 'Ended'),
                     'decade': row.get('Decade Started', 'N/A'),
                     'poster_url': row['Poster_URL'],
@@ -199,17 +227,37 @@ def get_media(
     sat_min: float = 0.0,
     sat_max: float = 1.0,
     bright_min: float = 0.0,
-    bright_max: float = 1.0
+    bright_max: float = 1.0,
+    year_min: int = 1920,
+    year_max: int = 2026
 ):
     response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate"
     items = FILMS if type == 'films' else TV_SHOWS
     
-    # Filter by saturation and brightness
-    filtered = [
-        item for item in items
-        if sat_min <= item['saturation'] <= sat_max and
-           bright_min <= item['brightness'] <= bright_max
-    ]
+    # Filter by saturation, brightness, and release year
+    filtered = []
+    for item in items:
+        # Saturation bounds
+        if not (sat_min <= item.get('saturation', 0.0) <= sat_max):
+            continue
+        # Brightness bounds
+        if not (bright_min <= item.get('brightness', 0.0) <= bright_max):
+            continue
+        
+        # Release Year bounds
+        item_year = item.get('parsed_year')
+        if item_year is None:
+            item_year = extract_year(item.get('year'))
+        
+        if item_year is not None:
+            if not (year_min <= item_year <= year_max):
+                continue
+        else:
+            # If bounds are narrowed from default limits, exclude missing years; otherwise keep them
+            if year_min > 1920 or year_max < 2026:
+                continue
+
+        filtered.append(item)
 
     # Rank by color similarity if color parameter is present
     if color:

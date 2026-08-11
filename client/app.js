@@ -10,6 +10,8 @@ const state = {
     satMax: 1.0,
     brightMin: 0.0,
     brightMax: 1.0,
+    yearMin: 1920,
+    yearMax: 2026,
     search: '',             // Search text query
     loadedData: []          // Raw results fetched from the server
 };
@@ -23,6 +25,12 @@ const dom = {
     colorOrbPreview: document.getElementById('color-orb-preview'),
     activeColorHex: document.getElementById('active-color-hex'),
     clearColorBtn: document.getElementById('clear-color'),
+    sliderYearMin: document.getElementById('slider-year-min'),
+    sliderYearMax: document.getElementById('slider-year-max'),
+    valYearMin: document.getElementById('val-year-min'),
+    valYearMax: document.getElementById('val-year-max'),
+    valYearSpan: document.getElementById('val-year-span'),
+    decadeBtns: document.querySelectorAll('.decade-btn'),
     sliderSatMin: document.getElementById('slider-sat-min'),
     sliderSatMax: document.getElementById('slider-sat-max'),
     sliderBrightMin: document.getElementById('slider-bright-min'),
@@ -115,6 +123,48 @@ function registerEventListeners() {
             fetchMedia();
         });
     });
+
+    // Release Year Quick Decade Presets
+    dom.decadeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const yMin = parseInt(btn.getAttribute('data-year-min'), 10);
+            const yMax = parseInt(btn.getAttribute('data-year-max'), 10);
+            setYearSliders(yMin, yMax);
+            updateDecadeButtonActiveState();
+            fetchMedia();
+        });
+    });
+
+    // Release Year Dual Sliders
+    if (dom.sliderYearMin) {
+        dom.sliderYearMin.addEventListener('input', (e) => {
+            state.yearMin = parseInt(e.target.value, 10);
+            if (dom.valYearMin) dom.valYearMin.textContent = state.yearMin;
+            if (state.yearMin > state.yearMax) {
+                state.yearMax = state.yearMin;
+                if (dom.sliderYearMax) dom.sliderYearMax.value = state.yearMin;
+                if (dom.valYearMax) dom.valYearMax.textContent = state.yearMin;
+            }
+            updateYearSpanLabel();
+            updateDecadeButtonActiveState();
+            triggerDebouncedSearch();
+        });
+    }
+
+    if (dom.sliderYearMax) {
+        dom.sliderYearMax.addEventListener('input', (e) => {
+            state.yearMax = parseInt(e.target.value, 10);
+            if (dom.valYearMax) dom.valYearMax.textContent = state.yearMax;
+            if (state.yearMax < state.yearMin) {
+                state.yearMin = state.yearMax;
+                if (dom.sliderYearMin) dom.sliderYearMin.value = state.yearMax;
+                if (dom.valYearMin) dom.valYearMin.textContent = state.yearMax;
+            }
+            updateYearSpanLabel();
+            updateDecadeButtonActiveState();
+            triggerDebouncedSearch();
+        });
+    }
 
     // Saturation Sliders
     if (dom.sliderSatMin) {
@@ -226,6 +276,46 @@ function clearColorFilter() {
     clearPresetActives();
 }
 
+// Dynamic Year Span Label Updater
+function updateYearSpanLabel() {
+    if (dom.valYearSpan) {
+        if (state.yearMin === 1920 && state.yearMax === 2026) {
+            dom.valYearSpan.textContent = '1920 – 2026';
+        } else if (state.yearMin === state.yearMax) {
+            dom.valYearSpan.textContent = `${state.yearMin}`;
+        } else {
+            dom.valYearSpan.textContent = `${state.yearMin} – ${state.yearMax}`;
+        }
+    }
+}
+
+// Sync Decade Presets active indicator
+function updateDecadeButtonActiveState() {
+    dom.decadeBtns.forEach(btn => {
+        const bMin = parseInt(btn.getAttribute('data-year-min'), 10);
+        const bMax = parseInt(btn.getAttribute('data-year-max'), 10);
+        if (state.yearMin === bMin && state.yearMax === bMax) {
+            btn.classList.add('active');
+        } else {
+            btn.classList.remove('active');
+        }
+    });
+}
+
+// Set Year sliders manually
+function setYearSliders(yMin, yMax) {
+    state.yearMin = yMin;
+    state.yearMax = yMax;
+
+    if (dom.sliderYearMin) dom.sliderYearMin.value = yMin;
+    if (dom.valYearMin) dom.valYearMin.textContent = yMin;
+
+    if (dom.sliderYearMax) dom.sliderYearMax.value = yMax;
+    if (dom.valYearMax) dom.valYearMax.textContent = yMax;
+
+    updateYearSpanLabel();
+}
+
 // Sync sliders configuration manually
 function setSliders(sMin, sMax, bMin, bMax) {
     state.satMin = sMin;
@@ -255,6 +345,8 @@ function clearPresetActives() {
 function resetAllFilters() {
     clearColorFilter();
     setSliders(0.0, 1.0, 0.0, 1.0);
+    setYearSliders(1920, 2026);
+    updateDecadeButtonActiveState();
     state.search = '';
     if (dom.searchInput) dom.searchInput.value = '';
     fetchMedia();
@@ -287,6 +379,7 @@ async function fetchMedia() {
     let url = `/api/media?type=${state.type}`;
     url += `&sat_min=${state.satMin}&sat_max=${state.satMax}`;
     url += `&bright_min=${state.brightMin}&bright_max=${state.brightMax}`;
+    url += `&year_min=${state.yearMin}&year_max=${state.yearMax}`;
     if (state.color) {
         url += `&color=${encodeURIComponent(state.color)}`;
     }
